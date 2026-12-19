@@ -1,0 +1,49 @@
+INHERIT: mkdocs.yml
+site_name: Zian mods guide
+site_url: https://ianblk.github.io/Zian-Docs/en/
+site_description: Admin guide for the Zian mods (NeoForge 1.21.1, Youer, Cobblemon)
+docs_dir: docs/en
+site_dir: site/en
+copyright: Zian mods · MIT License
+
+theme:
+  language: en
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - Installation: install.md
+      - Permissions on Youer: permissions.md
+      - Backups: backups.md
+  - Zian Core: core/index.md
+  - Zian GTS:
+      - gts/index.md
+      - Commands: gts/commands.md
+      - Permissions: gts/permissions.md
+      - Configuration: gts/config.md
+  - Zian GUI:
+      - gui/index.md
+      - Commands: gui/commands.md
+      - Permissions: gui/permissions.md
+      - Configuration: gui/config.md
+  - Zian Manager:
+      - manager/index.md
+      - Commands: manager/commands.md
+      - Permissions: manager/permissions.md
+      - Configuration: manager/config.md
+  - Zian Mobs:
+      - mobs/index.md
+      - Commands: mobs/commands.md
+      - Permissions: mobs/permissions.md
+      - Configuration: mobs/config.md
+  - Zian RCT:
+      - rct/index.md
+      - Commands: rct/commands.md
+      - Permissions: rct/permissions.md
+      - Configuration: rct/config.md
+  - Zian Utilities:
+      - utilities/index.md
+      - Commands: utilities/commands.md
+      - Permissions: utilities/permissions.md
+      - Configuration: utilities/config.md
+  - FAQ: faq.md
