@@ -36,13 +36,16 @@ En las tablas, «OP 2» significa «cualquier operador de nivel 2 o más, si no 
 | `/zianrct cap add <jugador>` | Sube el tope un paso (el `step` del perfil). | `zianrct.admin.cap.add` · OP 2 |
 | `/zianrct cap remove <jugador>` | Baja el tope un paso. | `zianrct.admin.cap.remove` · OP 2 |
 | `/zianrct progress <jugador>` | Muestra perfil, tope, líderes derrotados, siguiente líder y topes alcanzables. | `zianrct.admin.progress` · OP 2 |
-| `/zianrct reload` | Vuelve a leer `config/zianrct.json` y recarga el paquete de entrenadores. Solo se aplica si RCT verifica la progresión generada. | `zianrct.admin.reload` · OP 2 |
+| `/zianrct reload` | Vuelve a leer `config/zianrct.json` y recarga el paquete de entrenadores. Es de todo o nada: solo se aplica si RCT verifica la progresión generada. | `zianrct.admin.reload` · OP 2 |
 
 ```text
 /zianrct cap set Steve 30
 /zianrct progress Steve
 /zianrct reload
 ```
+
+!!! note "Qué NO relee `/zianrct reload`"
+    Solo vuelve a leer `config/zianrct.json`. No relee los premios (para eso, `/zianrct reward reload`), ni los formatos de batalla (`zianrct-trainer-options.json`), ni los entrenadores propios (`zianrct-custom-trainers.json`): esos dos se leen al reiniciar el servidor.
 
 ## Premios (jugadores)
 
@@ -62,7 +65,7 @@ En las tablas, «OP 2» significa «cualquier operador de nivel 2 o más, si no 
 | `/zianrct reward clear-items <entrenador>` | Vacía los objetos del premio. | `zianrct.admin.rewards.configure` · OP 2 |
 | `/zianrct reward remove <entrenador>` | Elimina el premio del entrenador. | `zianrct.admin.rewards.configure` · OP 2 |
 | `/zianrct reward policy <entrenador> unique` | El premio se cobra una sola vez por jugador. | `zianrct.admin.rewards.configure` · OP 2 |
-| `/zianrct reward policy <entrenador> repeat <minutos>` | El premio se puede volver a cobrar tras la espera (de 1 a 43200 minutos). | `zianrct.admin.rewards.configure` · OP 2 |
+| `/zianrct reward policy <entrenador> repeat <minutos>` | El premio se puede volver a cobrar tras la espera (de 10 a 43200 minutos). | `zianrct.admin.rewards.configure` · OP 2 |
 | `/zianrct reward enabled <true\|false>` | Activa o desactiva el sistema de premios. Los premios ya pendientes siguen siendo reclamables. | `zianrct.admin.rewards.configure` · OP 2 |
 | `/zianrct reward reload` | Vuelve a leer `config/zianrct-rewards.json`. No cambia premios ya reservados. | `zianrct.admin.rewards.configure` · OP 2 |
 | `/zianrct reward status` | Muestra el estado del servicio de premios. | `zianrct.admin.rewards.review` · OP 2 |
@@ -89,7 +92,7 @@ En las tablas, «OP 2» significa «cualquier operador de nivel 2 o más, si no 
 | `/zianrct legendary confirm-delivered <jugador> <entrenador> <evidencia>` | Cierra como entregada una prueba que está en revisión. No genera otro Pokémon. La evidencia debe tener entre 8 y 256 caracteres. | `zianrct.admin.legendary.resolve` · OP 2 |
 
 !!! note "El nodo `zianrct.legendary.claim` no se comprueba"
-    Los dos primeros comandos funcionan siempre para cualquier jugador, aunque LuckPerms diga lo contrario.
+    Los dos primeros comandos funcionan siempre para cualquier jugador, aunque LuckPerms diga lo contrario. Es deliberado: el nodo existe, pero el mod lo da siempre por permitido.
 
 ## Gestor de NPC (admin)
 

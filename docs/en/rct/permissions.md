@@ -28,6 +28,9 @@ If you denied `minecraft.command.*` globally on your server, grant these four ag
 
 ## Player nodes
 
+!!! note "Nodes that exist but are not checked"
+    `zianrct.battle` and `zianrct.legendary.claim` are registered, but the mod always treats them as allowed: this is deliberate. Setting them to `false` in LuckPerms blocks neither battles nor legendary trials.
+
 | Node | Default | What it allows |
 |---|---|---|
 | `zianrct.medals` | Everyone | `/medals` and `/medallas` (open the Medal Case). |

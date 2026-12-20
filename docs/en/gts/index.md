@@ -4,6 +4,18 @@ Zian GTS is a Pokémon market (GTS) for servers with Cobblemon. Players list Pok
 
 Every purchase goes through an operations journal: if the server crashes in the middle of an operation, the market locks and the administrator reviews what happened before reopening it. The market limits (offers per player, expiry, prices) are changed in game.
 
+## What's new in 1.1.0
+
+- Market operations are written to a **journal** (append-only, with checksums and checkpoints) on SQLite. If the journal is damaged, the market switches to **read-only** instead of carrying on.
+- Pokémon bought back by their seller are reconciled by UUID when the player logs in.
+- In-game editor and hot reload for `market.json`.
+- Expired listings are returned to their owner automatically.
+- History pages have a maximum size.
+- Every `/ZianGTS` subcommand requires an explicit permission.
+- AVECOINS failures are reported as failures.
+- Fully translated texts and interface fixes.
+- **Requires [Zian Core](../core/index.md)** on the server and clients: it provides the SQLite driver, which is why the file is much smaller.
+
 ## Requirements
 
 | Requirement | Version | Required |
@@ -17,7 +29,7 @@ Every purchase goes through an operations journal: if the server crashes in the 
 | AVECOINS | 2.5 and 3.0 checked; other versions work if their wallet classes match | See warning |
 | LuckPerms | any (mod or plugin) | Optional, server only |
 
-This guide covers **Zian GTS 1.0.3**.
+This guide covers **Zian GTS 1.1.0** (tested with NeoForge 21.1.268, Cobblemon 1.8.4 and Kotlin for Forge 5.13).
 
 !!! warning "AVECOINS is optional on paper only"
     The mod declares AVECOINS as optional, but at startup it checks its wallet and, if it is missing or does not match, **the market stays closed** (the server keeps running). Install AVECOINS if you want the market to open.

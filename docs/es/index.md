@@ -16,7 +16,7 @@ Los mods Zian son **siete mods para NeoForge 1.21.1** pensados para servidores *
 
 ## Por dónde empezar
 
-1. [Instalación](instalacion.md): en qué orden y en qué lado (servidor o cliente) va cada mod.
+1. [Instalación](instalacion.md): en qué orden y en qué lado (servidor o cliente) va cada mod, y el aviso sobre Raid Dens 0.14.10 y Cloth Config.
 2. [Permisos en Youer](permisos.md): cómo decide cada mod quién puede qué, con LuckPerms y con OP.
 3. [Copias de seguridad](copias.md): qué carpetas hay que copiar.
 4. [Preguntas frecuentes](faq.md): las dudas más comunes de administración.
@@ -24,6 +24,7 @@ Los mods Zian son **siete mods para NeoForge 1.21.1** pensados para servidores *
 ## Descargas y código
 
 - Los mods se descargan en **CurseForge**. Busca el nombre del mod, por ejemplo «Zian GTS». Zian Core está en <https://www.curseforge.com/minecraft/mc-mods/zian-core>.
+- Versiones publicadas que describe esta guía: Zian Core 1.0.0, GTS 1.1.0, GUI 0.2.0, Manager 0.4.0, Mobs 0.4.0, RCT 0.3.0 y Utilities 0.2.0, probadas con NeoForge 21.1.268, Cobblemon 1.8.4, Kotlin for Forge 5.13, GeckoLib 4.9.6 y Architectury 13.0.12. Mira [Instalación](instalacion.md).
 - El código es **libre (licencia MIT)** y está en GitHub, un repositorio por mod:
   [Zian-Core](https://github.com/IANBLK/Zian-Core) · [Zian-GTS](https://github.com/IANBLK/Zian-GTS) · [Zian-GUI](https://github.com/IANBLK/Zian-GUI) · [Zian-Manager](https://github.com/IANBLK/Zian-Manager) · [Zian-Mobs](https://github.com/IANBLK/Zian-Mobs) · [Zian-RCT](https://github.com/IANBLK/Zian-RCT) · [Zian-Utilities](https://github.com/IANBLK/Zian-Utilities).
 - Si encuentras un fallo, abre una incidencia en el repositorio del mod. No subas contraseñas, tokens, bases de datos de jugadores ni copias privadas del mundo.

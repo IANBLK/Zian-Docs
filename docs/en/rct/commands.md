@@ -36,13 +36,16 @@ In the tables, "OP 2" means "any operator of level 2 or higher, if no LuckPerms 
 | `/zianrct cap add <player>` | Raises the cap by one step (the profile's `step`). | `zianrct.admin.cap.add` · OP 2 |
 | `/zianrct cap remove <player>` | Lowers the cap by one step. | `zianrct.admin.cap.remove` · OP 2 |
 | `/zianrct progress <player>` | Shows profile, cap, defeated leaders, next leader and reachable caps. | `zianrct.admin.progress` · OP 2 |
-| `/zianrct reload` | Rereads `config/zianrct.json` and reloads the trainer pack. It only applies if RCT verifies the generated progression. | `zianrct.admin.reload` · OP 2 |
+| `/zianrct reload` | Rereads `config/zianrct.json` and reloads the trainer pack. It is all-or-nothing: it only applies if RCT verifies the generated progression. | `zianrct.admin.reload` · OP 2 |
 
 ```text
 /zianrct cap set Steve 30
 /zianrct progress Steve
 /zianrct reload
 ```
+
+!!! note "What `/zianrct reload` does NOT reread"
+    It only rereads `config/zianrct.json`. It does not reread prizes (use `/zianrct reward reload`), battle formats (`zianrct-trainer-options.json`) or custom trainers (`zianrct-custom-trainers.json`): those two are read when the server restarts.
 
 ## Prizes (players)
 
@@ -62,7 +65,7 @@ In the tables, "OP 2" means "any operator of level 2 or higher, if no LuckPerms 
 | `/zianrct reward clear-items <trainer>` | Empties the prize's items. | `zianrct.admin.rewards.configure` · OP 2 |
 | `/zianrct reward remove <trainer>` | Deletes the trainer's prize. | `zianrct.admin.rewards.configure` · OP 2 |
 | `/zianrct reward policy <trainer> unique` | The prize can be collected only once per player. | `zianrct.admin.rewards.configure` · OP 2 |
-| `/zianrct reward policy <trainer> repeat <minutes>` | The prize can be collected again after the wait (1 to 43200 minutes). | `zianrct.admin.rewards.configure` · OP 2 |
+| `/zianrct reward policy <trainer> repeat <minutes>` | The prize can be collected again after the wait (10 to 43200 minutes). | `zianrct.admin.rewards.configure` · OP 2 |
 | `/zianrct reward enabled <true\|false>` | Turns the prize system on or off. Prizes already pending can still be claimed. | `zianrct.admin.rewards.configure` · OP 2 |
 | `/zianrct reward reload` | Rereads `config/zianrct-rewards.json`. It does not change prizes already reserved. | `zianrct.admin.rewards.configure` · OP 2 |
 | `/zianrct reward status` | Shows the state of the prize service. | `zianrct.admin.rewards.review` · OP 2 |
@@ -89,7 +92,7 @@ In the tables, "OP 2" means "any operator of level 2 or higher, if no LuckPerms 
 | `/zianrct legendary confirm-delivered <player> <trainer> <evidence>` | Closes a trial that is in review as delivered. It does not generate another Pokémon. The evidence must be 8 to 256 characters long. | `zianrct.admin.legendary.resolve` · OP 2 |
 
 !!! note "The `zianrct.legendary.claim` node is not checked"
-    The first two commands always work for any player, even if LuckPerms says otherwise.
+    The first two commands always work for any player, even if LuckPerms says otherwise. This is deliberate: the node exists, but the mod always treats it as allowed.
 
 ## NPC manager (admin)
 

@@ -93,8 +93,8 @@ They need `zianmobs.admin.stats` (OP 2). The hologram ones can only be used by a
 | `/zianmobs stats reset-temporada confirmar` | Closes the season, saves a copy and starts a new one from zero. Totals do not change. |
 | `/zianmobs stats ver <player>` | Shows a player's statistics. |
 | `/zianmobs stats holograma poner <category> [name]` | Places a ranking hologram where you stand. |
-| `/zianmobs stats holograma quitar` | Removes the nearest hologram **immediately**, without asking for confirmation. |
-| `/zianmobs stats holograma quitar <hologram>` | Asks for confirmation to remove the given hologram. |
+| `/zianmobs stats holograma quitar` | Asks for confirmation to remove the nearest hologram. |
+| `/zianmobs stats holograma quitar <hologram>` | Asks for confirmation to remove the given hologram: a confirm button appears in chat. |
 | `/zianmobs stats holograma quitar <hologram> confirmar` | Removes it. |
 | `/zianmobs stats holograma mover [hologram]` | Moves it to your position. |
 | `/zianmobs stats holograma ajustar <dx> <dy> <dz> [hologram]` | Shifts it between -64 and 64 blocks per axis. |

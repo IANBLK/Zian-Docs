@@ -42,6 +42,12 @@ The sample buttons ask for nodes from other mods or plugins. These are treated a
 
 The rest of the sample buttons' nodes (`eternalcore.spawn`, `eternalcore.enderchest`, `eternalcore.fly`, `cobblemon.command.healpokemon.self`, `minecraft.command.healpokemon`, `cobblemon.command.pc` and `minecraft.command.pc`) are resolved by LuckPerms or Bukkit; on plain NeoForge only OPs pass.
 
+!!! note "The `eternalcore.*` nodes belong to another mod"
+    The sample menu's `spawn`, `enderchest` and `fly` buttons use **EternalCore** commands and permissions, which do not come with Zian. Without EternalCore those buttons show locked or do not work: remove them with the editor. The sample menu's GTS button asks for `ziangts.use` (the node Zian GTS checks).
+
+!!! note "The `eternalcore.*` nodes belong to another mod"
+    The sample menu's `spawn`, `enderchest` and `fly` buttons use **EternalCore** commands and permissions, which do not come with Zian. Without EternalCore those buttons show locked or do not work: remove them with the editor. The sample menu's GTS button asks for `ziangts.use` (the node Zian GTS checks).
+
 !!! note "A button is only as permissive as the command it runs"
     A button's permissions only decide whether it **shows unlocked**. When pressed, the command runs as the player and must pass its own permissions. If the button is allowed but the command is not, the player sees "You do not have access to this feature. Check your rank requirements.".
 

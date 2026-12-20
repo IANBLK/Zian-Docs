@@ -13,6 +13,19 @@ Everything is set up with JSON files and, above all, with **in-game editors** th
 !!! note "Language"
     The in-game texts exist in Spain Spanish (`es_es`), Mexican Spanish (`es_mx`) and English (`en_us`).
 
+## What's new in 0.2.0
+
+- **Battle pass** with 200 levels, a daily XP cap, double XP in the final days, paid extra levels with an editable loot table and Tebex commands. Configured in game.
+- **Daily rewards calendar** (the Trainer's Journal), also configurable in game.
+- New **raids**: crystals with a per-crystal cooldown, weekly raids, alpha raids, a raid editor and Raid Dens phased adventures. It asks for Raid Dens 0.14.10 and Cloth Config.
+- New **slot machine**: unbreakable block, profile editor, exact charging with a journal and safe prize delivery.
+- **Zian Breeding** gets an in-game editor.
+- The mount speed and stamina limits now also apply to flying, running and swimming, with a switch to allow or block flying with Pokémon.
+- Cobblenav hides Pokémon from disabled generations, and OPs are warned when no generation is open.
+- Shared editors with weighted lists and LuckPerms-aware permissions. Every text is in Spanish and English.
+- `raid cooldown reset` and the other raid admin commands now work from the console.
+- Requires **Zian Core** on client and server: it provides the SQLite driver, so the jar is much smaller.
+
 ## Requirements
 
 | Piece | Version | Required? |
@@ -33,6 +46,12 @@ Everything is set up with JSON files and, above all, with **in-game editors** th
 !!! warning "Flying with Pokémon"
     The mount speed and stamina control is only tested with Cobblemon 1.8.4. With another version it may switch itself off and the mod warns in the server log.
 
+!!! warning "Cobblemon Raid Dens 0.14.10"
+    Use **0.14.10**. Versions 0.14.8 and 0.14.9 are broken and must not be used. 0.14.10 also needs **Cloth Config** installed on the server and the clients.
+
+!!! note "Tested environment"
+    Zian Utilities 0.2.0 was tested with NeoForge 21.1.268 (Youer 1050), Cobblemon 1.8.4, Kotlin for Forge 5.13, GeckoLib 4.9.6 and Architectury 13.0.12.
+
 !!! note "Without AveCoins"
     If AveCoins is missing or its wallet is not compatible, only the features that use currencies are switched off and the reason is written to the log. The rest of the mod works.
 
@@ -52,6 +71,8 @@ The same `.jar` file and the same dependency versions must be on the **server an
 
 !!! warning "Generation control in a new world"
     In a new world no generation is active, and the mod cancels natural, fishing and PokéSnack spawns of species whose generation is not active. Switch on the ones you want with `/ZianUtilities generation enable gen1` (up to `gen9`) and check with `/ZianUtilities generation active`. See [Commands](commands.md#generation-control).
+
+    Since 0.2.0, if no generation is open when the server starts, it logs a `WARN` and sends a message to every OP who logs in while that stays true.
 
 ## What is created on first start
 

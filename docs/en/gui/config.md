@@ -78,7 +78,7 @@ This is the menu created if the folder is empty:
     },
     {
       "id": "gts", "name": "GTS", "icon": "minecraft:emerald",
-      "permissions": ["ziangts.open", "minecraft.command.ZianGTS"], "command": "ZianGTS"
+      "permissions": ["ziangts.use", "minecraft.command.ZianGTS"], "command": "ZianGTS"
     },
     {
       "id": "medals", "name": "Medallas", "icon": "minecraft:gold_nugget",

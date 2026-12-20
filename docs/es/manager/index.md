@@ -13,7 +13,7 @@ Además incluye **misiones por pasos entre NPC**, **apodos** con filtro de palab
 |---|---|---|
 | Minecraft | 1.21.1 | Sí |
 | Java | 21 | Sí |
-| NeoForge | 21.1.252 o superior | Sí |
+| NeoForge | 21.1.252 o superior (probado con 21.1.268) | Sí |
 | Zian Core (`ziancore`) | 1.0.0 o superior | Sí |
 | Lootr (`lootr`) | cualquiera | No |
 | LuckPerms | cualquiera (mod de NeoForge o plugin de Youer) | No (recomendado para repartir permisos) |
@@ -21,10 +21,19 @@ Además incluye **misiones por pasos entre NPC**, **apodos** con filtro de palab
 - Todas las dependencias están marcadas como «ambos lados»: instala el mismo archivo de Zian Manager y Zian Core **en el servidor y en cada cliente**.
 - Cobblemon **no** hace falta para Zian Manager.
 - Si instalas Lootr, los cofres de Zian Manager quedan fuera de su conversión de cofres.
-- El código de esta guía corresponde a la versión **0.3.0**.
+- Esta guía corresponde a la versión **0.4.0** (publicada en CurseForge), probada con NeoForge 21.1.268 (Youer 1050).
 
-!!! warning "Pendiente"
-    Los apodos, las misiones, las skins propias, el modo streamer y el almacenamiento SQLite están en el código de la versión 0.3.0, pero el registro de cambios publicado de esa versión solo habla de cofres, bóvedas, NPC, entradas y tiempos. Falta confirmar desde qué versión publicada llegan.
+## Novedades de la versión 0.4.0
+
+- **Modo streamer** con Twitch: varios canales, canjes de puntos, pesos de los premios con porcentaje (se editan con -/+), premios fijos, sorteo, aviso de directo con botón para abrirlo y vinculación de cuenta por código.
+- **Misiones** por jugador: progreso, entrega de objetos en un solo paso, máximo de misiones activas y editor en la GUI.
+- **Skins de NPC**: subida por archivo o enlace, PNG validados, flujo pendiente/aprobada y caché limitada en el cliente.
+- **Apodos** gratuitos para los jugadores.
+- El editor de botín de NPC añade copias rotativas, registro de cambios y deshacer.
+- Corregidos el prefijo de equipo duplicado sobre la cabeza, los bordes de las cajas de texto con escala de GUI 3-4 y los plurales.
+- Todos los textos están también en inglés.
+- Zian Core es ahora obligatorio en cliente y servidor: aporta el driver SQLite y el archivo de Zian Manager pesa mucho menos.
+- El protocolo cambia (manager21): actualiza servidor y clientes a la vez.
 
 ## Instalación
 

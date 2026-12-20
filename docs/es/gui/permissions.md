@@ -42,6 +42,12 @@ Los botones de ejemplo piden nodos de otros mods o plugins. Estos se consideran 
 
 El resto de nodos de los botones de ejemplo (`eternalcore.spawn`, `eternalcore.enderchest`, `eternalcore.fly`, `cobblemon.command.healpokemon.self`, `minecraft.command.healpokemon`, `cobblemon.command.pc` y `minecraft.command.pc`) los resuelve LuckPerms o Bukkit; en NeoForge puro solo pasan los OP.
 
+!!! note "Los nodos `eternalcore.*` son de otro mod"
+    Los botones `spawn`, `enderchest` y `fly` del menú de ejemplo usan comandos y permisos de **EternalCore**, que no viene con Zian. Sin EternalCore esos botones salen bloqueados o no funcionan: quítalos con el editor. El botón GTS del menú de ejemplo pide `ziangts.use` (el nodo que comprueba Zian GTS).
+
+!!! note "Los nodos `eternalcore.*` son de otro mod"
+    Los botones `spawn`, `enderchest` y `fly` del menú de ejemplo usan comandos y permisos de **EternalCore**, que no viene con Zian. Sin EternalCore esos botones salen bloqueados o no funcionan: quítalos con el editor. El botón GTS del menú de ejemplo pide `ziangts.use` (el nodo que comprueba Zian GTS).
+
 !!! note "Un botón es tan permisivo como el comando que lanza"
     Los permisos del botón solo deciden si se **muestra desbloqueado**. Al pulsarlo, el comando se ejecuta como el jugador y debe pasar sus propios permisos. Si el botón está permitido pero el comando no, el jugador ve «No tienes acceso a esta función. Consulta los requisitos de tu rango.».
 

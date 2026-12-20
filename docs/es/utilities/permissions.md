@@ -35,7 +35,7 @@ Hay tres tipos de nodo:
 | `zianutilities.admin.pase` | OP 2 o LuckPerms. **Solo OP 2** para el editor, `activar` y `desactivar` | Dar XP y niveles, temporadas, dimensiones, premios de jugadores, misiones, recargar y avisos de Tebex. El editor del pase (con el Diario) y activar o apagar el pase |
 | `zianutilities.calendario.use` | Todos | Abrir el Diario del entrenador |
 | `zianutilities.admin.calendario` | Solo OP 2 | `calendario ver`, `poner` y `reiniciar` |
-| `zianutilities.raid.use` | Todos | `raid estado`, `raid cooldown`, `raid semanal ver` y `salir-cola`, y entrar en duelos |
+| `zianutilities.raid.use` | Todos | `raid estado`, `raid cooldown` (también los administradores de raids), `raid semanal ver` y `salir-cola`, y entrar en duelos |
 | `zianutilities.admin.raid` | OP 2 o LuckPerms. **Solo OP 2** para el editor y `raid semanal deshacer` | Administrar raids y la raid semanal |
 | `zianutilities.gacha.use` | Todos | Abrir las gachas y tirar |
 | `zianutilities.admin.gacha` | Solo OP 2 | Revisar y resolver tiradas, y editar las gachas desde la pantalla |

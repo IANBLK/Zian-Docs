@@ -4,7 +4,7 @@
 
 | File | What it is for | When it is read |
 |---|---|---|
-| `config/zianrct.json` | League profile, leader chain, medals and messages. | When the mod loads, when the server starts and with `/zianrct reload`. |
+| `config/zianrct.json` | League profile, leader chain, medals and messages. | When the mod loads, when the server starts and with `/zianrct reload` (all-or-nothing). |
 | `config/zianrct/messages.json` | Prefix of chat messages. | Reread automatically, at most every 5 seconds. |
 | `config/zianrct-rewards.json` | Trainer prizes. | On startup and with `/zianrct reward reload`. The in-game editors update it right away. |
 | `config/zianrct-trainer-options.json` | Battle format (singles or doubles) per trainer. | On startup. The NPC manager updates it right away. |
@@ -43,8 +43,8 @@ It is created with the default values the first time. It is written safely (to a
 | `profiles.<profile>.medals[].texture` | text (optional) | `zianrct:textures/gui/medals/<id>.png` | Medal image (maximum 256). |
 | `profiles.<profile>.medals[].color` | text (optional) | no color | Medal color (maximum 16 characters). |
 | `profiles.<profile>.medals[].order` | number | 0 to 9 | Position in the Medal Case. Unique and not negative. |
-| `profiles.<profile>.giveMedalItem` | yes/no | `false` | Reserved. It does nothing today. |
-| `messages.capUnlocked` | text | `"Has desbloqueado el nivel {cap}."` | Only accepts `{cap}`. The mod does not show this message today. |
+| `profiles.<profile>.giveMedalItem` | yes/no | `false` | Reserved. It is a key with no effect: it is validated but does nothing, whatever you set. |
+| `messages.capUnlocked` | text | `"Has desbloqueado el nivel {cap}."` | Only accepts `{cap}`. It is validated on load, but the mod does not show this message: changing it has no visible effect. |
 | `messages.medalObtained` | text | `"Has obtenido {medal}."` | Message when a medal is won. Only accepts `{medal}`. |
 | `messages.reloadSuccess` | text | `"Configuración de Zian RCT recargada correctamente."` | Message after a successful reload. No placeholders allowed. |
 | `messages.currentCap` | text | `"Tu tope de nivel actual es {cap}."` | Reply of `/zianrct cap get`. Only accepts `{cap}`. |
@@ -233,7 +233,7 @@ Prizes a player collects after defeating each trainer. The mod creates it with e
 | `trainers.<id>.coins` | number | 100 to 1000 | Amount of coins (0 to 1728). If greater than 0, a currency is required. |
 | `trainers.<id>.items` | list of text | `[]` | Prize items (maximum 8). The editor adds them from your hand. |
 | `trainers.<id>.mode` | text | `"UNIQUE"` | `UNIQUE` is collected once per player; `REPEAT` can be collected again after the wait. |
-| `trainers.<id>.cooldownMinutes` | number | `0` | Wait in minutes. Must be `0` with `UNIQUE` and 1 to 43200 with `REPEAT`. |
+| `trainers.<id>.cooldownMinutes` | number | `0` | Wait in minutes. Must be `0` with `UNIQUE` and 1 to 43200 with `REPEAT` when the file is validated. By command or from the NPC manager the minimum is 10 minutes. |
 
 By default each leader pays 100, 150, 200, 250, 300, 350, 400, 450 and 500 copper coins in order, and the master Aurelia pays 1000.
 
@@ -432,7 +432,7 @@ An NPC cannot be changed while it is in a battle: the manager asks you to wait.
 | Control | What it does |
 |---|---|
 | Reward type (change) | Switches between unique and repeatable. |
-| Cooldown in minutes (24 h = 1440) and **Save type** | Sets the wait of a repeatable prize. |
+| Cooldown in minutes (24 h = 1440; minimum 10) and **Save type** | Sets the wait of a repeatable prize. |
 | AVECOINS currency / amount and **Save coins (0 = remove)** | Sets the currency and amount. |
 | **Add stack from my main hand** | Adds the item you are holding to the prize. |
 | **Clear items** | Removes the items; coins do not change. Asks for confirmation. |

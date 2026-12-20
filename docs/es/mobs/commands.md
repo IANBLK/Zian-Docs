@@ -93,8 +93,8 @@ Necesitan `zianmobs.admin.stats` (OP 2). Los de holograma solo los puede usar un
 | `/zianmobs stats reset-temporada confirmar` | Cierra la temporada, guarda una copia y empieza otra de cero. Los totales no cambian. |
 | `/zianmobs stats ver <jugador>` | Muestra las estadísticas de un jugador. |
 | `/zianmobs stats holograma poner <categoría> [nombre]` | Pone un holograma del ranking donde estás. |
-| `/zianmobs stats holograma quitar` | Quita **al instante** el holograma más cercano, sin pedir confirmación. |
-| `/zianmobs stats holograma quitar <holograma>` | Pide confirmación para quitar el holograma indicado. |
+| `/zianmobs stats holograma quitar` | Pide confirmación para quitar el holograma más cercano. |
+| `/zianmobs stats holograma quitar <holograma>` | Pide confirmación para quitar el holograma indicado: en el chat aparece un botón de confirmar. |
 | `/zianmobs stats holograma quitar <holograma> confirmar` | Lo quita. |
 | `/zianmobs stats holograma mover [holograma]` | Lo mueve a tu posición. |
 | `/zianmobs stats holograma ajustar <dx> <dy> <dz> [holograma]` | Lo desplaza entre -64 y 64 bloques por eje. |

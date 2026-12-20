@@ -19,6 +19,10 @@ Try in order:
 - **LuckPerms does not respond:** if it is installed but cannot give an answer, the mods deny. Check the log.
 - **Wrong group:** check with `lp user <player> permission check <node>` that the node reaches them and which group gives it.
 
+## Zian Utilities raids do not work, or Raid Dens fails to load
+
+Zian Utilities raids need **Cobblemon Raid Dens**; use **0.14.10** (without Raid Dens, Utilities starts but has no raids). Versions 0.14.8 and 0.14.9 are broken. Raid Dens also needs **Cloth Config**; without it, Raid Dens does not work. See [Installation](install.md).
+
 ## How do I reload the configuration without restarting?
 
 | Mod | How |

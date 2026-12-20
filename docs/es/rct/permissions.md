@@ -28,6 +28,9 @@ Si en tu servidor negaste `minecraft.command.*` de forma general, concede de nue
 
 ## Nodos de jugador
 
+!!! note "Nodos que existen pero no se comprueban"
+    `zianrct.battle` y `zianrct.legendary.claim` se registran, pero el mod los da siempre por permitidos: es deliberado. Ponerlos en `false` en LuckPerms no bloquea ni los combates ni las pruebas legendarias.
+
 | Nodo | Por defecto | Qué permite |
 |---|---|---|
 | `zianrct.medals` | Todos | `/medals` y `/medallas` (abrir el Medallero). |

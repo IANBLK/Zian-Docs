@@ -78,7 +78,7 @@ Este es el menú que se crea si la carpeta está vacía:
     },
     {
       "id": "gts", "name": "GTS", "icon": "minecraft:emerald",
-      "permissions": ["ziangts.open", "minecraft.command.ZianGTS"], "command": "ZianGTS"
+      "permissions": ["ziangts.use", "minecraft.command.ZianGTS"], "command": "ZianGTS"
     },
     {
       "id": "medals", "name": "Medallas", "icon": "minecraft:gold_nugget",

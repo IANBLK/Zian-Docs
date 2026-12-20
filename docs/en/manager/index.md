@@ -13,7 +13,7 @@ It also includes **step-by-step quests between NPCs**, **nicknames** with a word
 |---|---|---|
 | Minecraft | 1.21.1 | Yes |
 | Java | 21 | Yes |
-| NeoForge | 21.1.252 or higher | Yes |
+| NeoForge | 21.1.252 or higher (tested with 21.1.268) | Yes |
 | Zian Core (`ziancore`) | 1.0.0 or higher | Yes |
 | Lootr (`lootr`) | any | No |
 | LuckPerms | any (NeoForge mod or Youer plugin) | No (recommended for handing out permissions) |
@@ -21,10 +21,19 @@ It also includes **step-by-step quests between NPCs**, **nicknames** with a word
 - All dependencies are marked "both sides": install the same Zian Manager and Zian Core files **on the server and on every client**.
 - Cobblemon is **not** needed for Zian Manager.
 - If you install Lootr, Zian Manager chests are left out of its chest conversion.
-- This guide matches version **0.3.0** of the code.
+- This guide matches version **0.4.0** (published on CurseForge), tested with NeoForge 21.1.268 (Youer 1050).
 
-!!! warning "Pending"
-    Nicknames, quests, custom skins, streamer mode and SQLite storage are in the 0.3.0 code, but the published changelog for that version only mentions chests, vaults, NPCs, entrances and time limits. It still needs to be confirmed from which published version they ship.
+## What's new in 0.4.0
+
+- **Streamer mode** with Twitch: several channels, channel-point redemptions, prize weights shown as percentages (edit them with -/+), fixed prizes, giveaway, live announcement with a button to open the stream, and account linking by code.
+- Per-player **quests**: progress, item delivery in one step, active-quest limit and a GUI editor.
+- **NPC skins**: upload by file or link, validated PNGs, pending/approved flow and a bounded client cache.
+- Free **nicknames** for players.
+- The NPC loot editor gains rotating backups, a change log and undo.
+- Fixed the doubled team prefix on nameplates, text-box borders at GUI scale 3-4 and plural forms.
+- Every text is also available in English.
+- Zian Core is now required on client and server: it provides the SQLite driver, so the Zian Manager file is much smaller.
+- The protocol changes (manager21): update the server and all clients together.
 
 ## Installation
 

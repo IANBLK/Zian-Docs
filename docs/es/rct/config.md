@@ -4,7 +4,7 @@
 
 | Archivo | Para qué sirve | Cuándo se lee |
 |---|---|---|
-| `config/zianrct.json` | Perfil de la Liga, cadena de líderes, medallas y mensajes. | Al cargar el mod, al arrancar el servidor y con `/zianrct reload`. |
+| `config/zianrct.json` | Perfil de la Liga, cadena de líderes, medallas y mensajes. | Al cargar el mod, al arrancar el servidor y con `/zianrct reload` (de todo o nada). |
 | `config/zianrct/messages.json` | Prefijo de los mensajes del chat. | Se vuelve a leer solo, como mucho cada 5 segundos. |
 | `config/zianrct-rewards.json` | Premios de los entrenadores. | Al arrancar y con `/zianrct reward reload`. Los editores del juego lo actualizan al momento. |
 | `config/zianrct-trainer-options.json` | Formato de batalla (individual o doble) por entrenador. | Al arrancar. El Gestor de NPC lo actualiza al momento. |
@@ -43,8 +43,8 @@ Se crea con los valores por defecto la primera vez. Se escribe de forma segura (
 | `profiles.<perfil>.medals[].texture` | texto (opcional) | `zianrct:textures/gui/medals/<id>.png` | Imagen de la medalla (máximo 256). |
 | `profiles.<perfil>.medals[].color` | texto (opcional) | sin color | Color de la medalla (máximo 16 caracteres). |
 | `profiles.<perfil>.medals[].order` | número | de 0 a 9 | Posición en el Medallero. Único y no negativo. |
-| `profiles.<perfil>.giveMedalItem` | sí/no | `false` | Reservada. Hoy no hace nada. |
-| `messages.capUnlocked` | texto | `"Has desbloqueado el nivel {cap}."` | Solo admite `{cap}`. Hoy el mod no muestra este mensaje. |
+| `profiles.<perfil>.giveMedalItem` | sí/no | `false` | Reservada. Es una clave sin efecto: se valida pero no hace nada, ponga lo que pongas. |
+| `messages.capUnlocked` | texto | `"Has desbloqueado el nivel {cap}."` | Solo admite `{cap}`. Se valida al cargar, pero el mod no muestra este mensaje: cambiarlo no tiene efecto visible. |
 | `messages.medalObtained` | texto | `"Has obtenido {medal}."` | Mensaje al ganar una medalla. Solo admite `{medal}`. |
 | `messages.reloadSuccess` | texto | `"Configuración de Zian RCT recargada correctamente."` | Mensaje de recarga correcta. No admite marcadores. |
 | `messages.currentCap` | texto | `"Tu tope de nivel actual es {cap}."` | Respuesta de `/zianrct cap get`. Solo admite `{cap}`. |
@@ -233,7 +233,7 @@ Premios que cobra el jugador al vencer a cada entrenador. Lo crea el mod con pre
 | `trainers.<id>.coins` | número | de 100 a 1000 | Cantidad de monedas (de 0 a 1728). Si es mayor que 0 hace falta moneda. |
 | `trainers.<id>.items` | lista de textos | `[]` | Objetos del premio (máximo 8). Los añade el editor desde tu mano. |
 | `trainers.<id>.mode` | texto | `"UNIQUE"` | `UNIQUE` se cobra una vez por jugador; `REPEAT` se puede volver a cobrar tras la espera. |
-| `trainers.<id>.cooldownMinutes` | número | `0` | Espera en minutos. Debe ser `0` con `UNIQUE` y de 1 a 43200 con `REPEAT`. |
+| `trainers.<id>.cooldownMinutes` | número | `0` | Espera en minutos. Debe ser `0` con `UNIQUE` y de 1 a 43200 con `REPEAT` al validar el archivo. Por comando o desde el Gestor de NPC el mínimo es 10 minutos. |
 
 Por defecto cada líder paga 100, 150, 200, 250, 300, 350, 400, 450 y 500 monedas de cobre por orden, y la maestra Aurelia 1000.
 
@@ -432,7 +432,7 @@ No se puede cambiar un NPC mientras está en combate: el Gestor pide esperar.
 | Control | Qué hace |
 |---|---|
 | Tipo de premio (cambiar) | Alterna entre único y repetible. |
-| Espera en minutos (24 h = 1440) y **Guardar tipo** | Fija el tiempo de espera de un premio repetible. |
+| Espera en minutos (24 h = 1440; mínimo 10) y **Guardar tipo** | Fija el tiempo de espera de un premio repetible. |
 | Moneda AVECOINS / cantidad y **Guardar monedas (0 = quitar)** | Fija la moneda y la cantidad. |
 | **Añadir stack de mi mano principal** | Añade al premio el objeto que llevas en la mano. |
 | **Vaciar objetos** | Quita los objetos; las monedas no cambian. Pide confirmación. |

@@ -110,8 +110,8 @@ La **lista blanca** de comandos que pueden ejecutar como recompensa las misiones
 
 Si el archivo está dañado, la lista queda **vacía** y ninguna recompensa de tipo comando se ejecuta hasta arreglarlo. Cambiarla exige OP 4 (ver [Permisos](permissions.md)).
 
-!!! warning "Pendiente"
-    Los comandos de recompensa de misiones, del streamer y de los botones de NPC se ejecutan con el sistema de comandos de NeoForge. Falta comprobar en un servidor Youer si funcionan los que solo existen como comando de un plugin de Bukkit. El comando de salida del tiempo de dungeon sí intenta primero el sistema de Bukkit.
+!!! note "Comandos de plugins Bukkit en Youer"
+    Los comandos de recompensa de misiones, del streamer y de los botones de NPC se ejecutan directamente con el despachador de comandos de NeoForge, nunca con el de Bukkit, y con permisos totales. Un comando que solo exista como comando de un plugin de Bukkit puede no funcionar en Youer: usa comandos de NeoForge o de mods, o pruébalo antes. Si el comando no tiene efecto, queda registrado como fallido y no se reintenta. Solo el comando de salida del tiempo de dungeon intenta primero el sistema de Bukkit (consola).
 
 ### `quest-settings.json`
 
@@ -342,7 +342,7 @@ Con el SQLite activado, `/zianstorage manager status` muestra su estado y `/zian
 
 ## Editores dentro del juego
 
-Escribe `/zianmanager` con un permiso de admin (`zianmanager.admin`). Se abre el panel con nueve secciones. **Los textos de las pantallas están en español.**
+Escribe `/zianmanager` con un permiso de admin (`zianmanager.admin`). Se abre el panel con nueve secciones. **Los textos siguen el idioma del cliente (es_es, es_mx y en_us); esta guía nombra los botones en español.**
 
 | Sección del panel | Para qué sirve |
 |---|---|

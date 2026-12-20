@@ -19,6 +19,10 @@ Prueba por orden:
 - **LuckPerms no responde:** si está instalado pero no puede dar respuesta, los mods deniegan. Mira el registro.
 - **Grupo equivocado:** comprueba con `lp user <jugador> permission check <nodo>` que el nodo le llega y qué grupo se lo da.
 
+## Las incursiones (raids) de Utilities no funcionan o el servidor falla al cargar Raid Dens
+
+Las raids de Zian Utilities necesitan **Cobblemon Raid Dens**; usa la **0.14.10** (sin Raid Dens, Utilities arranca pero no hay raids). Las versiones 0.14.8 y 0.14.9 están rotas. Raid Dens necesita además **Cloth Config**; sin él, Raid Dens no funciona. Mira [Instalación](instalacion.md).
+
 ## ¿Cómo recargo la configuración sin reiniciar?
 
 | Mod | Cómo |

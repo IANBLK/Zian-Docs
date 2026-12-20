@@ -2,6 +2,12 @@
 
 Zian Core es una **librería común** de los mods Zian. No añade bloques, objetos, comandos ni permisos: no hay nada que configurar. Su trabajo es llevar **una sola copia del controlador de SQLite** (`sqlite-jdbc`, de Xerial) para que no la repita cada mod. Así cada mod Zian pesa menos y el servidor carga un solo controlador.
 
+## Novedades de la versión 1.0.0
+
+- Primera versión publicada. Un solo controlador SQLite (`sqlite-jdbc` 3.53.4.0) compartido por los mods Zian.
+- Solo lleva las librerías nativas de Windows, Linux, Linux-Musl y macOS: unos 5 MB en vez de 11,7 MB.
+- Es un recurso privado, no un módulo de Java, así que convive con el controlador SQLite que Bukkit trae en Youer.
+
 ## Qué mods la necesitan
 
 Estos cinco mods declaran Zian Core como **obligatorio** (versión 1.0.0 o superior):
@@ -25,7 +31,7 @@ Si falta Zian Core, el servidor no arranca el mod que la pide (NeoForge muestra 
 | Minecraft | 1.21.1 |
 | NeoForge | 21.1.267 o superior (hasta 21.1.x, no 21.2) |
 | Java | 21 |
-| Versión de Zian Core de esta guía | 1.0.0 |
+| Versión de Zian Core de esta guía | 1.0.0 (probada con NeoForge 21.1.268) |
 
 Funciona en NeoForge puro y en Youer. No depende de ningún plugin. Convive con el controlador SQLite que Bukkit ya trae en Youer.
 

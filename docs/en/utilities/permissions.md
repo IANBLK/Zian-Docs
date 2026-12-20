@@ -35,7 +35,7 @@ There are three kinds of node:
 | `zianutilities.admin.pase` | OP 2 or LuckPerms. **OP 2 only** for the editor, `activar` and `desactivar` | Give XP and levels, seasons, dimensions, player rewards, missions, reload and Tebex notices. The pass editor (with the Journal) and switching the pass on or off |
 | `zianutilities.calendario.use` | Everyone | Open the Trainer's Journal |
 | `zianutilities.admin.calendario` | OP 2 only | `calendario ver`, `poner` and `reiniciar` |
-| `zianutilities.raid.use` | Everyone | `raid estado`, `raid cooldown`, `raid semanal ver` and `salir-cola`, and entering duels |
+| `zianutilities.raid.use` | Everyone | `raid estado`, `raid cooldown` (raid administrators too), `raid semanal ver` and `salir-cola`, and entering duels |
 | `zianutilities.admin.raid` | OP 2 or LuckPerms. **OP 2 only** for the editor and `raid semanal deshacer` | Administer raids and the weekly raid |
 | `zianutilities.gacha.use` | Everyone | Open gachas and roll |
 | `zianutilities.admin.gacha` | OP 2 only | Review and resolve rolls, and edit gachas from the screen |

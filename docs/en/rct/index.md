@@ -14,13 +14,13 @@ Everything is set up with JSON files and in-game screens. No code is needed.
 | Requirement | Version | Required |
 |---|---|---|
 | Minecraft | 1.21.1 | Yes |
-| NeoForge | 21.1 or higher | Yes |
-| Cobblemon | 1.8.2 up to 1.8.x (below 1.9.0) | Yes |
+| NeoForge | 21.1 or higher (tested with 21.1.268) | Yes |
+| Cobblemon | 1.8.2 up to 1.8.x (below 1.9.0); tested with 1.8.4 | Yes |
 | RCTAPI (`rctapi`) | 0.16.2-beta up to 0.16.x (below 0.17.0) | Yes |
-| Architectury | 13.0.11 up to 13.x (below 14.0.0) | Yes |
-| Kotlin for Forge | 5.12.0 up to 5.x (below 6.0.0) | Yes |
-| Zian Core (`ziancore`) | 1.0.0 or higher | Yes |
-| AveCoins | any | No (only needed to pay prizes in coins) |
+| Architectury | 13.0.11 up to 13.x (below 14.0.0); tested with 13.0.12 | Yes |
+| Kotlin for Forge | 5.12.0 up to 5.x (below 6.0.0); tested with 5.13.0 | Yes |
+| Zian Core (`ziancore`) | 1.0.0 or higher (required on client and server) | Yes |
+| AveCoins | any (the adapter supports versions 3.0 and 4.1 or later) | No (only needed to pay prizes in coins) |
 | LuckPerms | any | No (recommended to hand out permissions) |
 
 !!! warning "Incompatible with the original RCT mod"
@@ -28,6 +28,21 @@ Everything is set up with JSON files and in-game screens. No code is needed.
 
 !!! note "Server and client"
     Every dependency is marked as "both sides". Players need Zian RCT and its required dependencies installed to join and to see the Medal Case and the editors.
+
+## What's new in 0.3.0
+
+- The reward journal moves to a per-player format. OPs get a warning when it reaches 50% and 80% of its limit.
+- If the reward journal cannot start, combats are blocked safely instead of risking prizes.
+- The minimum wait of a repeatable (`REPEAT`) prize is 10 minutes when set by command or from the NPC manager.
+- New **Rassvet League** section in `/zianrct npc` to tune prizes without a loaded NPC, with backups, undo and a change log.
+- A corrupt player file only blocks trial editing.
+- `/zianrct reload` is all-or-nothing: if anything fails, nothing is applied.
+- All texts are translatable.
+- The AveCoins adapter tolerates versions 3.0 and 4.1 or later.
+- Zian Core is required on client and server (it provides the SQLite driver, which is why the jar is lighter).
+
+!!! tip "Tested environment"
+    NeoForge 21.1.268 (Youer 1050), Cobblemon 1.8.4, Kotlin for Forge 5.13 and Architectury 13.0.12. Back up the world before upgrading and replace the old JAR.
 
 ## Installation
 

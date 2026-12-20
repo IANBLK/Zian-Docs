@@ -4,6 +4,15 @@ Zian GUI gathers the commands your players use most in an in-game menu. Each but
 
 Menus are stored in JSON files and are edited in game (`/ZianGui edit`) or by hand. Buttons without permission appear locked and explain which requirement is missing. Zian GUI does not ship the features it links to: buttons can point to other Zian mods, to plugins or to vanilla commands.
 
+## What's new in 0.2.0
+
+- Menus carry a `formatVersion` field. A file from a future version is rejected and **never overwritten**.
+- `zian.gui.edit` and `zian.gui.reload` require **OP level 4**: LuckPerms wildcards no longer grant them.
+- Holders of `zian.gui.reload` get a warning on login if any menu failed to load.
+- The GTS button in the sample menu asks for `ziangts.use`, and the public-permission warning names the real roots.
+- All client, server and network texts are translatable; editor fixes.
+- Network protocol 5: **update the server and the clients together**.
+
 ## Requirements
 
 | Requirement | Version | Required |
@@ -14,7 +23,7 @@ Menus are stored in JSON files and are edited in game (`/ZianGui edit`) or by ha
 | LuckPerms | any (mod or plugin) | Optional |
 | Other Zian mods and plugins | the ones you use in your buttons | Optional |
 
-This guide covers **Zian GUI 0.1.1**. Zian GUI does **not** need Zian Core.
+This guide covers **Zian GUI 0.2.0** (tested with NeoForge 21.1.268). Zian GUI does **not** need Zian Core.
 
 ## Installation
 
@@ -35,7 +44,7 @@ This guide covers **Zian GUI 0.1.1**. Zian GUI does **not** need Zian Core.
 | Message prefix | `config/ziangui/messages.json` | The first time the mod sends a message. |
 
 !!! warning "The sample menu links to other things"
-    The sample `principal.json` includes buttons that call commands from other mods or plugins (`spawn`, `enderchest` and `fly`, which are commands of a utilities plugin; `healpokemon` and `pc`, from Cobblemon; Zian Utilities, GTS and RCT). If you do not have those commands, the button does not work and says the destination is not available. Remove or change those buttons with the editor.
+    The sample `principal.json` includes buttons that call commands from other mods or plugins (`spawn`, `enderchest` and `fly`, which are **EternalCore** commands and **do not come with Zian**; `healpokemon` and `pc`, from Cobblemon; Zian Utilities, GTS and RCT). If you do not have those commands, the button does not work and says the destination is not available. Remove or change those buttons with the editor. The GTS button asks for `ziangts.use`.
 
 ## What the player sees
 

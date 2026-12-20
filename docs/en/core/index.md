@@ -2,6 +2,12 @@
 
 Zian Core is a **shared library** for the Zian mods. It adds no blocks, items, commands or permissions: there is nothing to configure. Its job is to carry **a single copy of the SQLite driver** (`sqlite-jdbc`, by Xerial) so each mod does not repeat it. This makes every Zian mod smaller and the server loads just one driver.
 
+## What's new in 1.0.0
+
+- First published release. One SQLite driver (`sqlite-jdbc` 3.53.4.0) shared by the Zian mods.
+- Only the native libraries for Windows, Linux, Linux-Musl and macOS are bundled: about 5 MB instead of 11.7 MB.
+- It is a private resource, not a Java module, so it coexists with the SQLite driver Bukkit ships on Youer.
+
 ## Which mods need it
 
 These five mods declare Zian Core as **required** (version 1.0.0 or higher):
@@ -25,7 +31,7 @@ If Zian Core is missing, the server does not start the mod that asks for it (Neo
 | Minecraft | 1.21.1 |
 | NeoForge | 21.1.267 or higher (up to 21.1.x, not 21.2) |
 | Java | 21 |
-| Zian Core version in this guide | 1.0.0 |
+| Zian Core version in this guide | 1.0.0 (tested with NeoForge 21.1.268) |
 
 It works on plain NeoForge and on Youer. It does not depend on any plugin. It coexists with the SQLite driver that Bukkit already ships on Youer.
 

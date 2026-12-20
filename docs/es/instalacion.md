@@ -15,14 +15,31 @@ Esta página sirve para montar un servidor con varios mods Zian. Cada mod tiene 
 
 El juego carga los mods según sus dependencias, así que el orden de copiado no importa. Este orden sirve para que no se te olvide nada:
 
-1. **Servidor base:** Youer con Minecraft 1.21.1 y NeoForge 21.1.267 o superior, con Java 21.
-2. **Librerías comunes:** Cobblemon (1.8.2 o superior, sin llegar a 1.9) y Kotlin for Forge (lo piden GTS, RCT y Utilities).
+1. **Servidor base:** Youer con Minecraft 1.21.1 y NeoForge 21.1.267 o superior (probado con 21.1.268, la de Youer 1050), con Java 21.
+2. **Librerías comunes:** Cobblemon (1.8.2 o superior, sin llegar a 1.9; probado con 1.8.4) y Kotlin for Forge (lo piden GTS, RCT y Utilities; probado con 5.13).
 3. **Librerías de cada mod** (solo las de los mods que instales): AVECOINS, Architectury, GeckoLib y RCTAPI. Mira la tabla de abajo.
 4. **[Zian Core](core/index.md)**, que necesitan GTS, Manager, Mobs, RCT y Utilities.
 5. **Los mods Zian** que quieras.
 6. **LuckPerms** (opcional) en el servidor.
 7. Arranca el servidor y revisa el registro: no debe haber errores de dependencias.
 8. Entra con un cliente que tenga los mismos mods y prueba el comando de cada mod.
+
+## Versiones publicadas y entorno probado
+
+| Mod | Versión publicada |
+|---|---|
+| Zian Core | 1.0.0 |
+| Zian GTS | 1.1.0 |
+| Zian GUI | 0.2.0 |
+| Zian Manager | 0.4.0 |
+| Zian Mobs | 0.4.0 |
+| Zian RCT | 0.3.0 |
+| Zian Utilities | 0.2.0 |
+
+Esta combinación se ha probado con **NeoForge 21.1.268 (Youer 1050)**, **Cobblemon 1.8.4**, **Kotlin for Forge 5.13**, **GeckoLib 4.9.6** y **Architectury 13.0.12**. **Zian Core es obligatorio en cliente y servidor** para GTS, Manager, Mobs, RCT y Utilities; Zian GUI no lo necesita.
+
+!!! warning "Raid Dens: usa la 0.14.10 (y Cloth Config)"
+    Las raids de Zian Utilities necesitan **Cobblemon Raid Dens**; usa la **0.14.10** (sin Raid Dens, Utilities arranca pero no hay raids). Las versiones **0.14.8 y 0.14.9 están rotas**: no las uses. Raid Dens a su vez necesita **Cloth Config**; instálalo junto a Raid Dens.
 
 ## Dependencias de cada mod
 
@@ -31,12 +48,12 @@ Estas versiones salen del archivo de dependencias de cada mod (`neoforge.mods.to
 | Mod (versión de esta guía) | NeoForge | Obligatorias | Opcionales |
 |---|---|---|---|
 | [Zian Core](core/index.md) 1.0.0 | 21.1.267 o superior (no 21.2) | Ninguna | Ninguna |
-| [Zian GTS](gts/index.md) 1.0.3 | 21.1.228 o superior | Zian Core 1.0.0+, Cobblemon [1.8.2, 1.9), Kotlin for Forge [5.10, 6) | AVECOINS (**necesario en la práctica**: sin él el mercado no abre), LuckPerms (servidor) |
-| [Zian GUI](gui/index.md) 0.1.1 | 21.1.228 o superior (no 21.2) | Ninguna | Los mods o plugins a los que enlacen tus botones |
-| [Zian Manager](manager/index.md) 0.3.0 | 21.1.252 o superior | Zian Core 1.0.0+ | Lootr |
-| [Zian Mobs](mobs/index.md) 0.3.2 | 21.1.259 o superior | Zian Core 1.0.0+, GeckoLib [4.9.3, 5) | Ninguna |
-| [Zian RCT](rct/index.md) 0.2.4 | 21.1 o superior | Zian Core 1.0.0+, Cobblemon [1.8.2, 1.9), RCTAPI [0.16.2-beta, 0.17), Architectury [13.0.11, 14), Kotlin for Forge [5.12, 6) | AVECOINS |
-| [Zian Utilities](utilities/index.md) 0.1.2 | 21.1 o superior | Zian Core 1.0.0+, Cobblemon [1.8.2, 1.9), Kotlin for Forge 5.10 o superior de la rama 5 (lo pide su README; su archivo de dependencias no lo declara) | Cobblemon Raid Dens [0.14.5, 0.15), Jade 15.10 o superior |
+| [Zian GTS](gts/index.md) 1.1.0 | 21.1.228 o superior | Zian Core 1.0.0+, Cobblemon [1.8.2, 1.9), Kotlin for Forge [5.10, 6) | AVECOINS (**necesario en la práctica**: sin él el mercado no abre), LuckPerms (servidor) |
+| [Zian GUI](gui/index.md) 0.2.0 | 21.1.228 o superior (no 21.2) | Ninguna | Los mods o plugins a los que enlacen tus botones |
+| [Zian Manager](manager/index.md) 0.4.0 | 21.1.252 o superior | Zian Core 1.0.0+ | Lootr |
+| [Zian Mobs](mobs/index.md) 0.4.0 | 21.1.259 o superior | Zian Core 1.0.0+, GeckoLib [4.9.3, 5) | Ninguna |
+| [Zian RCT](rct/index.md) 0.3.0 | 21.1 o superior | Zian Core 1.0.0+, Cobblemon [1.8.2, 1.9), RCTAPI [0.16.2-beta, 0.17), Architectury [13.0.11, 14), Kotlin for Forge [5.12, 6) | AVECOINS |
+| [Zian Utilities](utilities/index.md) 0.2.0 | 21.1 o superior | Zian Core 1.0.0+, Cobblemon [1.8.2, 1.9), Kotlin for Forge [5.10, 6) | Cobblemon Raid Dens [0.14.5, 0.15) (usa la **0.14.10**; necesita Cloth Config), Jade 15.10 o superior |
 
 Los corchetes son versiones **incluidas** y el paréntesis, **excluidas**: «[1.8.2, 1.9)» vale de 1.8.2 a 1.8.x, pero no 1.9.
 

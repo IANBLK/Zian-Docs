@@ -14,13 +14,13 @@ Todo se configura con archivos JSON y con pantallas dentro del juego. No hace fa
 | Requisito | Versión | Obligatorio |
 |---|---|---|
 | Minecraft | 1.21.1 | Sí |
-| NeoForge | 21.1 o superior | Sí |
-| Cobblemon | de 1.8.2 a 1.8.x (menor que 1.9.0) | Sí |
+| NeoForge | 21.1 o superior (probado con 21.1.268) | Sí |
+| Cobblemon | de 1.8.2 a 1.8.x (menor que 1.9.0); probado con 1.8.4 | Sí |
 | RCTAPI (`rctapi`) | de 0.16.2-beta a 0.16.x (menor que 0.17.0) | Sí |
-| Architectury | de 13.0.11 a 13.x (menor que 14.0.0) | Sí |
-| Kotlin for Forge | de 5.12.0 a 5.x (menor que 6.0.0) | Sí |
-| Zian Core (`ziancore`) | 1.0.0 o superior | Sí |
-| AveCoins | cualquiera | No (necesario solo para pagar premios en monedas) |
+| Architectury | de 13.0.11 a 13.x (menor que 14.0.0); probado con 13.0.12 | Sí |
+| Kotlin for Forge | de 5.12.0 a 5.x (menor que 6.0.0); probado con 5.13.0 | Sí |
+| Zian Core (`ziancore`) | 1.0.0 o superior (obligatorio en cliente y servidor) | Sí |
+| AveCoins | cualquiera (el adaptador admite las versiones 3.0 y 4.1 o posteriores) | No (necesario solo para pagar premios en monedas) |
 | LuckPerms | cualquiera | No (recomendado para repartir permisos) |
 
 !!! warning "Incompatible con el mod RCT original"
@@ -28,6 +28,21 @@ Todo se configura con archivos JSON y con pantallas dentro del juego. No hace fa
 
 !!! note "Servidor y cliente"
     Todas las dependencias están marcadas como «ambos lados». Los jugadores necesitan instalar Zian RCT y sus dependencias obligatorias para entrar y para ver el Medallero y los editores.
+
+## Novedades de la versión 0.3.0
+
+- El diario de premios pasa a un formato por jugador. Los OP reciben un aviso cuando llega al 50 % y al 80 % de su límite.
+- Si el diario de premios no puede arrancar, los combates se bloquean con seguridad en vez de arriesgar premios.
+- La espera mínima de un premio repetible (`REPEAT`) es de 10 minutos al configurarla por comando o desde el Gestor de NPC.
+- Nueva sección **Liga Rassvet** en `/zianrct npc` para ajustar premios sin NPC cargado, con copias de seguridad, deshacer y registro de cambios.
+- Un archivo de jugador corrupto solo bloquea la edición de pruebas.
+- `/zianrct reload` es de todo o nada: si algo falla, no se aplica nada.
+- Todos los textos son traducibles.
+- Adaptador de AveCoins tolerante con las versiones 3.0 y 4.1 o posteriores.
+- Zian Core es obligatorio en cliente y servidor (aporta el driver SQLite y por eso el jar es más ligero).
+
+!!! tip "Entorno probado"
+    NeoForge 21.1.268 (Youer 1050), Cobblemon 1.8.4, Kotlin for Forge 5.13 y Architectury 13.0.12. Haz copia del mundo antes de actualizar y sustituye el JAR antiguo.
 
 ## Instalación
 

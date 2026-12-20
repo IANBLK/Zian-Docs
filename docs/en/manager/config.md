@@ -110,8 +110,8 @@ The **whitelist** of commands that quests and streamer mode may run as a reward.
 
 If the file is damaged, the list is **empty** and no command-type reward runs until it is fixed. Changing it requires OP 4 (see [Permissions](permissions.md)).
 
-!!! warning "Pending"
-    The reward commands of quests, streamer mode and NPC buttons are run through NeoForge's command system. It still needs to be checked on a Youer server whether commands that only exist as a Bukkit plugin command work. The dungeon time exit command does try the Bukkit system first.
+!!! note "Bukkit plugin commands on Youer"
+    The reward commands of quests, streamer mode and NPC buttons are run directly through NeoForge's command dispatcher, never through Bukkit's, with full permissions. A command that only exists as a Bukkit plugin command may not work on Youer: use NeoForge or mod commands, or test it first. If the command has no effect, it is logged as failed and not retried. Only the dungeon time exit command tries the Bukkit system (console) first.
 
 ### `quest-settings.json`
 
@@ -344,7 +344,7 @@ With SQLite enabled, `/zianstorage manager status` shows its state and `/ziansto
 
 ## In-game editors
 
-Type `/zianmanager` with an admin permission (`zianmanager.admin`). The panel opens with nine sections. **The screen texts are in Spanish.** Below, each button is given with its Spanish name and a translation in brackets.
+Type `/zianmanager` with an admin permission (`zianmanager.admin`). The panel opens with nine sections. **The screen texts follow the client language (en_us, es_es and es_mx).** Below, each button is given with its Spanish name and a translation in brackets.
 
 | Panel section | What it is for |
 |---|---|

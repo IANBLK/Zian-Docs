@@ -56,7 +56,7 @@ Everything hangs from `/ZianUtilities pase admin` and needs `zianutilities.admin
 | `/ZianUtilities pase admin activar` | Switches the pass on. | OP 2 only |
 | `/ZianUtilities pase admin desactivar` | Does not switch anything off: warns that players will stop earning XP and asks you to repeat with `confirmar`. | OP 2 only |
 | `/ZianUtilities pase admin desactivar confirmar` | Switches the pass off. Player data is kept. | OP 2 only |
-| `/ZianUtilities pase admin recargar` | Reads `zianutilities-pase.json` and the season rewards again. If there is an error, the previous configuration stays. | OP 2 or LuckPerms |
+| `/ZianUtilities pase admin recargar` | Reads `zianutilities-pase.json` and the season rewards again. If there is an error, the previous configuration stays. **It does not reload the calendar** (the Journal is read again on start and when saved from its editor). | OP 2 or LuckPerms |
 | `/ZianUtilities pase admin dimension lista` | Lists the dimensions open to missions. | OP 2 or LuckPerms |
 | `/ZianUtilities pase admin dimension abrir <dimension>` | Opens a dimension (for example `minecraft:the_nether`) to missions. Saves a backup and reloads. | OP 2 or LuckPerms |
 | `/ZianUtilities pase admin dimension cerrar <dimension>` | Closes it. | OP 2 or LuckPerms |
@@ -114,7 +114,7 @@ Diagnostic commands to check missions and AveCoins payments.
 | Command | What it does | Who can |
 |---|---|---|
 | `/ZianUtilities reward status` | Says whether missions and their payments are on and whether AveCoins is compatible, with the currencies it manages. | `zianutilities.admin.rewards` · OP 2 or LuckPerms |
-| `/ZianUtilities reward balance` | Shows your balance of `avecoins:coppercoin`. | OP 2 or LuckPerms · players only |
+| `/ZianUtilities reward balance` | Shows your balance of `avecoins:coppercoin`. It is always that currency: you cannot pick another. | OP 2 or LuckPerms · players only |
 | `/ZianUtilities reward inspect <claimId>` | Shows a reward claim by its identifier. | OP 2 or LuckPerms |
 | `/ZianUtilities reward testcredit` | Credit test with a copper coin. It only exists if the server is started with `-Dzianutilities.rewardTestCreditEnabled=true`. | **OP 3** and that option · players only |
 
@@ -128,7 +128,7 @@ Diagnostic commands to check missions and AveCoins payments.
 | Command | What it does | Who can |
 |---|---|---|
 | `/ZianUtilities raid estado` | Says whether duels are on and from which tier, whether you are in a duel and your cooldowns. | `zianutilities.raid.use` · Everyone · players only |
-| `/ZianUtilities raid cooldown` | Your cooldowns per tier. | Everyone · players only |
+| `/ZianUtilities raid cooldown` | Your cooldowns per tier. | Everyone and raid administrators · players only |
 | `/ZianUtilities raid semanal ver` | Weekly raid status. | Everyone (players) · OP 2 or LuckPerms (administrators) |
 | `/ZianUtilities raid semanal salir-cola` | Leaves the weekly raid queue. | Everyone · players only |
 
@@ -139,7 +139,7 @@ They need `zianutilities.admin.raid` (OP 2 or LuckPerms), except where noted.
 | Command | What it does | Who can |
 |---|---|---|
 | `/ZianUtilities raid cooldown ver <player>` | Another player's cooldowns. It must be typed as a player. | OP 2 or LuckPerms |
-| `/ZianUtilities raid cooldown reset <player> [tier]` | Resets the player's cooldowns. Without a tier, all of them. With a tier (1 to 7), only that one. It must be typed as a player. | OP 2 or LuckPerms |
+| `/ZianUtilities raid cooldown reset <player> [tier]` | Resets the player's cooldowns. Without a tier, all of them. With a tier (1 to 7), only that one. `<player>` is an online player. It also works from the console. | OP 2 or LuckPerms |
 | `/ZianUtilities raid reload` | Reloads `zianutilities-raids.json`. If it fails, it keeps the previous one. | OP 2 or LuckPerms |
 | `/ZianUtilities raid duelo cancelar <player>` | Cancels the player's duel. The attempt is not spent. | OP 2 or LuckPerms |
 | `/ZianUtilities raid config ver` | Shows the active configuration. | OP 2 or LuckPerms |
@@ -266,11 +266,14 @@ It decides which Pokémon generations (`gen1` to `gen9`) can appear on the serve
 ```
 
 !!! warning "New world"
-    At the start no generation is active. Meanwhile, the mod cancels Cobblemon's natural, fishing and PokéSnack spawns. Switch on the ones you want before opening the server.
+    At the start no generation is active. Meanwhile, the mod cancels Cobblemon's natural, fishing and PokéSnack spawns. Switch on the ones you want before opening the server. If you start with none open, the log gets a `WARN` and every OP who logs in receives a notice with the `generation enable gen1` command.
 
 ## Flight and mount movement
 
 It limits the speed and stamina of **all** Pokémon mounts (flying, running and swimming). It does not change the players' permission to fly. All subcommands need `zianutilities.admin.riding` (OP 2 or LuckPerms).
+
+!!! note "Factory limits"
+    On a new server the limits are already on: **65% speed and 60% stamina**. Change them with `vuelo velocidad` and `vuelo estamina`, or remove them with `vuelo desactivar`.
 
 | Command | What it does |
 |---|---|
