@@ -288,7 +288,7 @@ Then assign the table to a creature (Rewards tab) or to a zone (the zone's Rewar
 
 Each zone is organized in tabs: **Basic** (name, activation, mob group and number of waves), **Size** (center and radii, with a 60-second preview of the bounds), **Encounter** (waves, pause, respawn, scaling by players and final boss), **Points** (automatic ground or saved points), **Rewards** and **Advanced** (ordered stages, cancel encounter, delete).
 
-<!-- captura: editor de zona con la pestaña Tamaño y la vista previa de límites -->
+![Zone editor, Size tab](../assets/capturas/mobs-zona-tamano.png){ loading=lazy }
 
 In simple mode you choose one mob group and repeat it for 1 to 16 waves. The amount adjusts itself: 1 to 3 enemies at the start, 2 more for each additional player and a maximum of 8. With ordered stages you can mix waves and bosses (up to 17 stages).
 

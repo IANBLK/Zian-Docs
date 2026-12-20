@@ -207,8 +207,8 @@ Example: `"allowed": ["give {player} minecraft:diamond 5", "lp user {player} per
 - **How it saves:** it checks everything on the server, makes a copy of the previous file (up to 10, in `world/data/zianutilities/pase_v1/config-backups`) and notes it in `changes.jsonl`. There is an **Undo** button. What is already earned or planned does not change; neither do today's and this week's missions, until the next reset.
 - **What is not edited there:** `xp.levels`, `xp.xpPerLevel`, the daily XP caps, the boost, the season length and the `boss`, `raid` and `weeklyRaid` sources. Those are changed by hand in the file and then `pase admin recargar`.
 
-<!-- captura: editor del pase, pestaña Gratis -->
-<!-- captura: editor del pase, pestaña Ajustes -->
+![Pass editor, Free tab](../assets/capturas/utilities-pase-gratis.png){ loading=lazy }
+![Pass editor, Settings tab](../assets/capturas/utilities-pase-ajustes.png){ loading=lazy }
 
 !!! tip "Tebex"
     Tebex only has to run the command `pase admin premium dar <player> <season> <transaction>` from the console when it sells, and `premium quitar` when it refunds. See [Commands](commands.md#premium-and-tebex). The mod records each transaction so premium is not given twice and leaves half-done purchases marked so you can repeat the same command.
@@ -262,7 +262,7 @@ The example has useful vanilla items every day, copper and iron AveCoins coins o
 - **What is edited:** the switch, the 7 or 28 day cycle, big days, the streak, what happens at the end (Hold or Restart) and the minimum minutes online, and the rewards of each day (the same types as in the pass).
 - **How it saves:** with a copy (up to 10, in `world/data/zianutilities/calendario_v1/config-backups`) and a change log. What players have already claimed does not change.
 
-<!-- captura: editor del pase, pestaña Diario -->
+![Pass editor, Journal tab](../assets/capturas/utilities-pase-diario.png){ loading=lazy }
 
 ## Rewards (shared format)
 
@@ -441,7 +441,7 @@ Default file:
 - **What is edited:** duels (switch on, tier they start from, generation filter, reward delivery), the numbers of each tier (time, boss health and damage, phases, attacks, requirements, prize and extra prizes), and the weekly raid (rotation, entrance, limits, queue and each raid with its boss, mode and prizes).
 - **How it saves:** it checks everything, makes a copy of each file (up to 10, in `world/data/zianutilities/raids_v1/config-backups`) and notes it in the log. There is **Undo**; `raid config deshacer` and `raid semanal deshacer` also exist.
 
-<!-- captura: editor de raids -->
+![Raid editor](../assets/capturas/utilities-raids-editor.png){ loading=lazy }
 
 ## Slot machine
 
@@ -505,7 +505,7 @@ A profile with an item, a currency or a species that does not exist on your serv
 - **What is edited:** profiles (new, duplicate, delete), their name, price, cooldown, mode and prize rows with their weight and real probability; and which profile the machine you look at uses ("Assign to the machine").
 - **How it saves:** it checks everything (including items and species), makes a copy (up to 10, in `config/zianutilities/tragaperras-backups`) and notes it in `config/zianutilities/tragaperras-changes.jsonl`. There is **Undo**. What players have already won does not change.
 
-<!-- captura: editor de tragaperras -->
+![Slot machine editor](../assets/capturas/utilities-tragaperras-editor.png){ loading=lazy }
 
 ## Gacha
 
@@ -580,7 +580,7 @@ Each player's **slots** come out like this: `defaultSlots`, or `vipSlots` with `
 - **What is edited:** *General* tab (breeding on, respect active generations, base and minimum time in hours, normal, VIP and maximum slots, alpha probability) and *Currencies* tab (which currencies accelerate and how many minutes each unit removes).
 - **How it saves:** it checks everything on the server, saves with a copy (up to 10, in `world/data/zianutilities/breeding_v1/config-backups`), notes the change and **applies it without restarting**. If the file changed while you were editing, it discards your changes and reads it again. There is **Undo** and **Default values** (which only changes the screen until you press Save).
 
-<!-- captura: editor de crianza, pestaña Monedas -->
+![Breeding editor, Coins tab](../assets/capturas/utilities-crianza-monedas.png){ loading=lazy }
 
 ## Quests
 

@@ -114,4 +114,4 @@ lp group admin permission set zianutilities.admin true
 !!! warning "OP 2 only nodes cannot be given with LuckPerms"
     The pass and raid editors, gacha administration, the slot machine and the administration of the Journal require the player to be OP level 2. LuckPerms can only take it away with `false`.
 
-<!-- captura: menú Zian con un administrador (tarjetas de editor visibles) -->
+![Zian menu as seen by an admin](../assets/capturas/utilities-hub-admin.png){ loading=lazy }

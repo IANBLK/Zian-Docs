@@ -114,4 +114,4 @@ lp group admin permission set zianutilities.admin true
 !!! warning "Los de «Solo OP 2» no se pueden dar con LuckPerms"
     Los editores del pase y de raids, las gachas de administración, la tragaperras y el Diario de administración exigen que el jugador sea OP de nivel 2. LuckPerms solo puede quitárselo con `false`.
 
-<!-- captura: menú Zian con un administrador (tarjetas de editor visibles) -->
+![Menú Zian visto por un administrador](../assets/capturas/utilities-hub-admin.png){ loading=lazy }

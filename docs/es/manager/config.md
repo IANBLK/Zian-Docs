@@ -459,7 +459,7 @@ Si en el momento de entrar ningún punto es seguro, el jugador no se mueve. Un j
 
 Las claves de cada pestaña son las de la tabla de arriba (`dungeon-time.json`). Se aplican al pulsar **Guardar cambios**.
 
-<!-- captura: editor de tiempos, pestaña Pantalla con el temporizador -->
+![Editor de tiempos, pestaña Pantalla](../assets/capturas/manager-tiempos-pantalla.png){ loading=lazy }
 
 ### Apodos
 

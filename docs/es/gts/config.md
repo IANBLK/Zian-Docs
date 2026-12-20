@@ -63,7 +63,7 @@ Los mismos cinco límites se editan en una pantalla del juego, sin abrir el arch
 
 **Quién puede:** quien tenga `ziangts.admin.editor` (por defecto, OP 2). El servidor vuelve a comprobarlo al guardar.
 
-<!-- captura: pantalla «Configuración del mercado GTS» con los cinco campos -->
+![Editor de configuración del mercado GTS](../assets/capturas/gts-editor.png){ loading=lazy }
 
 **Qué se edita** (pantalla «Configuración del mercado GTS»):
 

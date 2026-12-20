@@ -207,8 +207,8 @@ Ejemplo: `"allowed": ["give {player} minecraft:diamond 5", "lp user {player} per
 - **Cómo guarda:** comprueba todo en el servidor, hace copia del archivo anterior (hasta 10, en `world/data/zianutilities/pase_v1/config-backups`) y lo anota en `changes.jsonl`. Hay botón **Deshacer**. Lo que ya está ganado o planificado no cambia; las misiones de hoy y de esta semana tampoco, hasta el próximo reinicio.
 - **Lo que no se edita ahí:** `xp.levels`, `xp.xpPerLevel`, los topes de XP del día, el refuerzo, la duración de la temporada y las fuentes `boss`, `raid` y `weeklyRaid`. Esos se cambian a mano en el archivo y luego `pase admin recargar`.
 
-<!-- captura: editor del pase, pestaña Gratis -->
-<!-- captura: editor del pase, pestaña Ajustes -->
+![Editor del pase, pestaña Gratis](../assets/capturas/utilities-pase-gratis.png){ loading=lazy }
+![Editor del pase, pestaña Ajustes](../assets/capturas/utilities-pase-ajustes.png){ loading=lazy }
 
 !!! tip "Tebex"
     Tebex solo tiene que ejecutar el comando `pase admin premium dar <jugador> <temporada> <transacción>` desde la consola al vender, y `premium quitar` al devolver. Ver [Comandos](commands.md#premium-y-tebex). El mod apunta cada transacción para no dar el premium dos veces y deja las compras a medias marcadas para repetir el mismo comando.
@@ -262,7 +262,7 @@ El ejemplo trae objetos útiles de vanilla cada día, monedas de cobre y hierro 
 - **Qué se edita:** el interruptor, el ciclo de 7 o 28 días, los días grandes, la racha, qué pasa al terminar (Quedarse o Reiniciar) y los minutos mínimos conectado, y los premios de cada día (los mismos tipos que en el pase).
 - **Cómo guarda:** con copia (hasta 10, en `world/data/zianutilities/calendario_v1/config-backups`) y registro de cambios. Lo que los jugadores ya han reclamado no cambia.
 
-<!-- captura: editor del pase, pestaña Diario -->
+![Editor del pase, pestaña Diario](../assets/capturas/utilities-pase-diario.png){ loading=lazy }
 
 ## Premios (formato común)
 
@@ -441,7 +441,7 @@ Archivo por defecto:
 - **Qué se edita:** los duelos (activar, tier desde el que empiezan, filtro de generaciones, entrega de premios), los números de cada tier (tiempo, vida y daño del jefe, fases, ataques, requisitos, premio y premios extra), y la raid semanal (rotación, entrada, límites, cola y cada raid con su jefe, modo y premios).
 - **Cómo guarda:** comprueba todo, hace copia de cada archivo (hasta 10, en `world/data/zianutilities/raids_v1/config-backups`) y lo anota en el registro. Hay **Deshacer**; también existen `raid config deshacer` y `raid semanal deshacer`.
 
-<!-- captura: editor de raids -->
+![Editor de raids](../assets/capturas/utilities-raids-editor.png){ loading=lazy }
 
 ## Tragaperras
 
@@ -505,7 +505,7 @@ Un perfil con un objeto, una moneda o una especie que no existen en tu servidor 
 - **Qué se edita:** los perfiles (nuevo, duplicar, borrar), su nombre, precio, espera, modo y filas de premio con su peso y la probabilidad real; y qué perfil usa la máquina que miras («Asignar a la máquina»).
 - **Cómo guarda:** comprueba todo (incluidos objetos y especies), hace copia (hasta 10, en `config/zianutilities/tragaperras-backups`) y lo anota en `config/zianutilities/tragaperras-changes.jsonl`. Hay **Deshacer**. Lo que los jugadores ya han ganado no cambia.
 
-<!-- captura: editor de tragaperras -->
+![Editor de la tragaperras](../assets/capturas/utilities-tragaperras-editor.png){ loading=lazy }
 
 ## Gacha
 
@@ -580,7 +580,7 @@ Las **ranuras** de cada jugador salen así: `defaultSlots`, o `vipSlots` con `zi
 - **Qué se edita:** pestaña *General* (crianza activada, respetar generaciones activas, tiempo base y mínimo en horas, ranuras normales, VIP y máximas, probabilidad de alfa) y pestaña *Monedas* (qué monedas aceleran y cuántos minutos quita cada unidad).
 - **Cómo guarda:** comprueba todo en el servidor, guarda con copia (hasta 10, en `world/data/zianutilities/breeding_v1/config-backups`), anota el cambio y **lo aplica sin reiniciar**. Si el archivo cambió mientras editabas, descarta tus cambios y lo vuelve a leer. Hay **Deshacer** y **Valores por defecto** (que solo cambia la pantalla hasta que pulses Guardar).
 
-<!-- captura: editor de crianza, pestaña Monedas -->
+![Editor de crianza, pestaña Monedas](../assets/capturas/utilities-crianza-monedas.png){ loading=lazy }
 
 ## Misiones
 

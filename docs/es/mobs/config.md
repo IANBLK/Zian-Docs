@@ -285,7 +285,7 @@ Después, asigna la tabla a una criatura (pestaña Premios) o a una zona (pesta�
 
 Cada zona se organiza en pestañas: **Básico** (nombre, activación, grupo de mobs y número de oleadas), **Tamaño** (centro y radios, con vista previa de 60 segundos de los límites), **Encuentro** (oleadas, pausa, reaparición, escalado por jugadores y jefe final), **Puntos** (suelo automático o puntos guardados), **Premios** y **Avanzado** (etapas ordenadas, cancelar encuentro, eliminar).
 
-<!-- captura: editor de zona con la pestaña Tamaño y la vista previa de límites -->
+![Editor de zona, pestaña Tamaño](../assets/capturas/mobs-zona-tamano.png){ loading=lazy }
 
 En el modo sencillo, eliges un grupo de mobs y lo repites de 1 a 16 oleadas. La cantidad se ajusta sola: de 1 a 3 enemigos al principio, 2 más por cada jugador adicional y un máximo de 8. Con etapas ordenadas puedes mezclar oleadas y jefes (hasta 17 etapas).
 

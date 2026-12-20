@@ -461,7 +461,7 @@ If no point is safe at the moment of entering, the player does not move. A mount
 
 The keys on each tab are the ones in the table above (`dungeon-time.json`). They apply when you press **Guardar cambios**.
 
-<!-- captura: editor de tiempos, pestaña Pantalla con el temporizador -->
+![Time editor, Screen tab](../assets/capturas/manager-tiempos-pantalla.png){ loading=lazy }
 
 ### Nicknames
 

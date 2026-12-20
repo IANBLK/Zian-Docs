@@ -63,7 +63,7 @@ The same five limits can be edited in an in-game screen, without opening the fil
 
 **Who can:** anyone with `ziangts.admin.editor` (by default, OP 2). The server checks it again when saving.
 
-<!-- captura: pantalla «Configuración del mercado GTS» con los cinco campos -->
+![GTS market settings editor](../assets/capturas/gts-editor.png){ loading=lazy }
 
 **What can be edited** ("GTS market settings" screen):
 
