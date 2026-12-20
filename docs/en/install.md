@@ -38,8 +38,8 @@ The game loads mods according to their dependencies, so the copy order does not 
 
 This combination was tested with **NeoForge 21.1.268 (Youer 1050)**, **Cobblemon 1.8.4**, **Kotlin for Forge 5.13**, **GeckoLib 4.9.6** and **Architectury 13.0.12**. **Zian Core is required on client and server** for GTS, Manager, Mobs, RCT and Utilities; Zian GUI does not need it.
 
-!!! warning "Raid Dens: use 0.14.10 (and Cloth Config)"
-    Zian Utilities raids need **Cobblemon Raid Dens**; use **0.14.10** (without Raid Dens, Utilities starts but has no raids). Versions **0.14.8 and 0.14.9 are broken**: do not use them. Raid Dens in turn needs **Cloth Config**; install it alongside Raid Dens.
+!!! warning "Utilities requires Raid Dens 0.14.10 or later and Cloth Config"
+    Zian Utilities **requires Cobblemon Raid Dens 0.14.10 or later** (0.14 line) and **Cloth Config**: without them the server does not start. Versions **0.14.8 and 0.14.9 are broken**: do not use them. Raid Dens in turn needs **Cloth Config**; install it alongside Raid Dens.
 
 ## Each mod's dependencies
 
@@ -53,7 +53,7 @@ These versions come from each mod's dependencies file (`neoforge.mods.toml`). Mi
 | [Zian Manager](manager/index.md) 0.4.0 | 21.1.252 or higher | Zian Core 1.0.0+ | Lootr |
 | [Zian Mobs](mobs/index.md) 0.4.0 | 21.1.259 or higher | Zian Core 1.0.0+, GeckoLib [4.9.3, 5) | None |
 | [Zian RCT](rct/index.md) 0.3.0 | 21.1 or higher | Zian Core 1.0.0+, Cobblemon [1.8.2, 1.9), RCTAPI [0.16.2-beta, 0.17), Architectury [13.0.11, 14), Kotlin for Forge [5.12, 6) | AVECOINS |
-| [Zian Utilities](utilities/index.md) 0.2.0 | 21.1 or higher | Zian Core 1.0.0+, Cobblemon [1.8.2, 1.9), Kotlin for Forge [5.10, 6) | Cobblemon Raid Dens [0.14.5, 0.15) (use **0.14.10**; it needs Cloth Config), Jade 15.10 or higher |
+| [Zian Utilities](utilities/index.md) 0.2.0 | 21.1 or higher | Zian Core 1.0.0+, Cobblemon [1.8.2, 1.9), Kotlin for Forge [5.10, 6), Cobblemon Raid Dens [0.14.10, 0.15) and Cloth Config | Jade 15.10 or higher |
 
 Square brackets mean versions **included** and parentheses mean **excluded**: "[1.8.2, 1.9)" accepts 1.8.2 up to 1.8.x, but not 1.9.
 

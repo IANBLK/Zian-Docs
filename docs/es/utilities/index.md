@@ -3,7 +3,7 @@
 Zian Utilities es el mod más grande de la familia Zian. Reúne en un solo archivo las funciones de progreso y entretenimiento de un servidor Cobblemon:
 
 - **Pase de batalla** con temporadas, misiones diarias y semanales, premios gratis y premium (compatible con Tebex) y un **Diario del entrenador** de recompensas diarias.
-- **Raids** con duelos contra el jefe y una **raid semanal** rotatoria (necesita Cobblemon Raid Dens).
+- **Raids** con duelos contra el jefe y una **raid semanal** rotatoria (con Cobblemon Raid Dens, obligatorio).
 - **Crianza** de Pokémon con espera, ranuras y aceleración con monedas de AveCoins.
 - **Gachas**, **tragaperras** y **misiones globales** de captura con recompensas.
 - **Control de generaciones** de las apariciones, **límite de velocidad y estamina** de las monturas Pokémon y un encantamiento de minería 3×3.
@@ -23,7 +23,7 @@ Todo se configura con archivos JSON y, sobre todo, con **editores dentro del jue
 | Zian Core | 1.0.0 o superior | Sí |
 | Cobblemon | de 1.8.2 a 1.8.x (la versión probada es la 1.8.4) | Sí |
 | Kotlin for Forge | 5.10 o una 5.x posterior | Sí |
-| Cobblemon Raid Dens | de 0.14.5 a 0.14.x | Opcional. **Sin él no existen las raids** (ni sus comandos ni su editor) |
+| Cobblemon Raid Dens | 0.14.10 o posterior (rama 0.14) | **Obligatorio.** Las raids son las que hacen posible el PvP. Necesita Cloth Config |
 | AveCoins | cualquier versión cuya cartera sea compatible (comprobada con 2.5 y 3.0) | Opcional. Hace falta para monedas y tickets (crianza acelerada, gachas, premios en monedas) |
 | LuckPerms | cualquiera | Opcional. Ver [Permisos](permissions.md) |
 | Zian RCT | cualquiera | Opcional. Si está, los Pokémon de premio del pase no superan el tope de nivel del jugador |
@@ -42,7 +42,7 @@ El mismo archivo `.jar` y las mismas versiones de las dependencias deben estar e
 
 1. Para el servidor y haz una copia del mundo, de `config/` y de `mods/`.
 2. Copia en `mods/` del servidor el `.jar` de Zian Utilities, el de Zian Core y el de Kotlin for Forge. Cobblemon debe estar ya instalado.
-3. Si quieres raids, copia también Cobblemon Raid Dens. Si quieres monedas y tickets, copia AveCoins.
+3. Copia también Cobblemon Raid Dens 0.14.10 o posterior y Cloth Config (obligatorios). Si quieres monedas y tickets, copia AveCoins.
 4. Haz lo mismo en la carpeta `mods/` de cada jugador (o en el modpack que reparta tu servidor).
 5. Arranca el servidor y mira el registro: debe aparecer `Pase listo`, `Calendario listo` y `Tragaperras lista`.
 6. Entra al juego y escribe `/ZianUtilities`. Se abre el menú Zian.
@@ -62,7 +62,7 @@ El mismo archivo `.jar` y las mismas versiones de las dependencias deben estar e
 | `config/zianutilities-pase-commands.json` | Lista de comandos permitidos en premios (vacía; se crea al usar el pase) |
 | `config/zianutilities-calendario.json` | Diario del entrenador con premios de ejemplo (apagado por defecto) |
 | `config/zianutilities-breeding.json` | Crianza (apagada por defecto) |
-| `config/zianutilities-raids.json` y `config/zianutilities-weekly-raids.json` | Raids y raid semanal (apagadas). Solo con Raid Dens |
+| `config/zianutilities-raids.json` y `config/zianutilities-weekly-raids.json` | Raids y raid semanal (apagadas) |
 | `config/zianutilities-tragaperras.json` | Un perfil de tragaperras de ejemplo |
 | `config/zianutilities-riding.json` | Límites de las monturas (activos por defecto) |
 | `config/zianutilities-features.properties` | Interruptores de misiones y gachas |

@@ -21,7 +21,7 @@ Prueba por orden:
 
 ## Las incursiones (raids) de Utilities no funcionan o el servidor falla al cargar Raid Dens
 
-Las raids de Zian Utilities necesitan **Cobblemon Raid Dens**; usa la **0.14.10** (sin Raid Dens, Utilities arranca pero no hay raids). Las versiones 0.14.8 y 0.14.9 están rotas. Raid Dens necesita además **Cloth Config**; sin él, Raid Dens no funciona. Mira [Instalación](instalacion.md).
+Zian Utilities **exige Cobblemon Raid Dens 0.14.10 o posterior** y **Cloth Config**. Las versiones 0.14.8 y 0.14.9 están rotas. Raid Dens necesita además **Cloth Config**; sin él, Raid Dens no funciona. Mira [Instalación](instalacion.md).
 
 ## ¿Cómo recargo la configuración sin reiniciar?
 

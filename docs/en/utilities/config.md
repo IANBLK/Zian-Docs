@@ -287,8 +287,6 @@ Mission currency rewards are paid through AveCoins and are recorded in `world/da
 
 ## Raids and weekly raid
 
-!!! warning "They need Cobblemon Raid Dens"
-    Without Raid Dens these files are not created and there are no raid commands or editor.
 
 ### `config/zianutilities-raids.json`
 

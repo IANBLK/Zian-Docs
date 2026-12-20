@@ -287,8 +287,6 @@ Las recompensas en monedas de las misiones se pagan por AveCoins y quedan en un 
 
 ## Raids y raid semanal
 
-!!! warning "Necesitan Cobblemon Raid Dens"
-    Sin Raid Dens no se crean estos archivos y no hay comandos ni editor de raids.
 
 ### `config/zianutilities-raids.json`
 

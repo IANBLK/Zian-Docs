@@ -38,8 +38,8 @@ El juego carga los mods según sus dependencias, así que el orden de copiado no
 
 Esta combinación se ha probado con **NeoForge 21.1.268 (Youer 1050)**, **Cobblemon 1.8.4**, **Kotlin for Forge 5.13**, **GeckoLib 4.9.6** y **Architectury 13.0.12**. **Zian Core es obligatorio en cliente y servidor** para GTS, Manager, Mobs, RCT y Utilities; Zian GUI no lo necesita.
 
-!!! warning "Raid Dens: usa la 0.14.10 (y Cloth Config)"
-    Las raids de Zian Utilities necesitan **Cobblemon Raid Dens**; usa la **0.14.10** (sin Raid Dens, Utilities arranca pero no hay raids). Las versiones **0.14.8 y 0.14.9 están rotas**: no las uses. Raid Dens a su vez necesita **Cloth Config**; instálalo junto a Raid Dens.
+!!! warning "Utilities exige Raid Dens 0.14.10 o posterior y Cloth Config"
+    Zian Utilities **exige Cobblemon Raid Dens 0.14.10 o posterior** (rama 0.14) y **Cloth Config**: sin ellos el servidor no arranca. Las versiones **0.14.8 y 0.14.9 están rotas**: no las uses. Raid Dens a su vez necesita **Cloth Config**; instálalo junto a Raid Dens.
 
 ## Dependencias de cada mod
 
@@ -53,7 +53,7 @@ Estas versiones salen del archivo de dependencias de cada mod (`neoforge.mods.to
 | [Zian Manager](manager/index.md) 0.4.0 | 21.1.252 o superior | Zian Core 1.0.0+ | Lootr |
 | [Zian Mobs](mobs/index.md) 0.4.0 | 21.1.259 o superior | Zian Core 1.0.0+, GeckoLib [4.9.3, 5) | Ninguna |
 | [Zian RCT](rct/index.md) 0.3.0 | 21.1 o superior | Zian Core 1.0.0+, Cobblemon [1.8.2, 1.9), RCTAPI [0.16.2-beta, 0.17), Architectury [13.0.11, 14), Kotlin for Forge [5.12, 6) | AVECOINS |
-| [Zian Utilities](utilities/index.md) 0.2.0 | 21.1 o superior | Zian Core 1.0.0+, Cobblemon [1.8.2, 1.9), Kotlin for Forge [5.10, 6) | Cobblemon Raid Dens [0.14.5, 0.15) (usa la **0.14.10**; necesita Cloth Config), Jade 15.10 o superior |
+| [Zian Utilities](utilities/index.md) 0.2.0 | 21.1 o superior | Zian Core 1.0.0+, Cobblemon [1.8.2, 1.9), Kotlin for Forge [5.10, 6), Cobblemon Raid Dens [0.14.10, 0.15) y Cloth Config | Jade 15.10 o superior |
 
 Los corchetes son versiones **incluidas** y el paréntesis, **excluidas**: «[1.8.2, 1.9)» vale de 1.8.2 a 1.8.x, pero no 1.9.
 

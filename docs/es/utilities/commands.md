@@ -120,8 +120,8 @@ Comandos de diagnóstico para revisar las misiones y los pagos en AveCoins.
 
 ## Raids y raid semanal
 
-!!! warning "Necesitan Cobblemon Raid Dens"
-    Si Raid Dens no está instalado, todo este grupo de comandos **no existe**. Los duelos empiezan desde el tier configurado (por defecto el 5); los tiers inferiores usan la batalla normal de Raid Dens.
+!!! note "Duelos y tiers"
+    Los duelos empiezan desde el tier configurado (por defecto el 5); los tiers inferiores usan la batalla normal de Raid Dens.
 
 ### Para jugadores
 

@@ -120,8 +120,8 @@ Diagnostic commands to check missions and AveCoins payments.
 
 ## Raids and weekly raid
 
-!!! warning "They need Cobblemon Raid Dens"
-    If Raid Dens is not installed, this whole group of commands **does not exist**. Duels start from the configured tier (5 by default); lower tiers use the normal Raid Dens battle.
+!!! note "Duels and tiers"
+    Duels start from the configured tier (5 by default); lower tiers use the normal Raid Dens battle.
 
 ### For players
 

@@ -3,7 +3,7 @@
 Zian Utilities is the biggest mod of the Zian family. It puts the progress and entertainment features of a Cobblemon server in a single file:
 
 - **Battle pass** with seasons, daily and weekly missions, free and premium rewards (Tebex compatible) and a **Trainer's Journal** with daily rewards.
-- **Raids** with duels against the boss and a rotating **weekly raid** (needs Cobblemon Raid Dens).
+- **Raids** with duels against the boss and a rotating **weekly raid** (with Cobblemon Raid Dens, required).
 - Pokémon **breeding** with a waiting time, slots and acceleration with AveCoins currencies.
 - **Gachas**, **slot machines** and global capture **quests** with rewards.
 - **Generation control** for spawns, a **speed and stamina limit** for Pokémon mounts and a 3×3 mining enchantment.
@@ -36,7 +36,7 @@ Everything is set up with JSON files and, above all, with **in-game editors** th
 | Zian Core | 1.0.0 or higher | Yes |
 | Cobblemon | from 1.8.2 to 1.8.x (the tested version is 1.8.4) | Yes |
 | Kotlin for Forge | 5.10 or a later 5.x | Yes |
-| Cobblemon Raid Dens | from 0.14.5 to 0.14.x | Optional. **Without it raids do not exist** (no commands and no editor) |
+| Cobblemon Raid Dens | 0.14.10 or later (0.14 line) | **Required.** Raids are what make PvP possible. Needs Cloth Config |
 | AveCoins | any version with a compatible wallet (checked with 2.5 and 3.0) | Optional. Needed for currencies and tickets (accelerated breeding, gachas, currency rewards) |
 | LuckPerms | any | Optional. See [Permissions](permissions.md) |
 | Zian RCT | any | Optional. If present, the pass prize Pokémon do not go above the player's level cap |
@@ -61,7 +61,7 @@ The same `.jar` file and the same dependency versions must be on the **server an
 
 1. Stop the server and back up the world, `config/` and `mods/`.
 2. Copy the Zian Utilities `.jar`, the Zian Core one and the Kotlin for Forge one to the server's `mods/` folder. Cobblemon must already be installed.
-3. If you want raids, also copy Cobblemon Raid Dens. If you want currencies and tickets, copy AveCoins.
+3. Also copy Cobblemon Raid Dens 0.14.10 or later and Cloth Config (required). If you want currencies and tickets, copy AveCoins.
 4. Do the same in each player's `mods/` folder (or in the modpack your server distributes).
 5. Start the server and look at the log: you should see `Pase listo`, `Calendario listo` and `Tragaperras lista`.
 6. Join the game and type `/ZianUtilities`. The Zian menu opens.
@@ -83,7 +83,7 @@ The same `.jar` file and the same dependency versions must be on the **server an
 | `config/zianutilities-pase-commands.json` | List of commands allowed in rewards (empty; created when the pass is used) |
 | `config/zianutilities-calendario.json` | Trainer's Journal with example rewards (off by default) |
 | `config/zianutilities-breeding.json` | Breeding (off by default) |
-| `config/zianutilities-raids.json` and `config/zianutilities-weekly-raids.json` | Raids and weekly raid (off). Only with Raid Dens |
+| `config/zianutilities-raids.json` and `config/zianutilities-weekly-raids.json` | Raids and weekly raid (off) |
 | `config/zianutilities-tragaperras.json` | An example slot machine profile |
 | `config/zianutilities-riding.json` | Mount limits (on by default) |
 | `config/zianutilities-features.properties` | Quest and gacha switches |
