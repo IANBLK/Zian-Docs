@@ -1,0 +1,93 @@
+site_name: Guía de los mods Zian
+site_url: https://ianblk.github.io/Zian-Docs/
+site_description: Guía para administradores de los mods Zian (NeoForge 1.21.1, Youer, Cobblemon)
+repo_url: https://github.com/IANBLK
+repo_name: IANBLK
+docs_dir: docs/es
+site_dir: site
+copyright: Mods Zian · Licencia MIT
+
+theme:
+  name: material
+  language: es
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  palette:
+    scheme: slate
+    primary: custom
+    accent: custom
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+extra_css:
+  - assets/zian.css
+
+extra:
+  alternate:
+    - name: Español
+      link: /Zian-Docs/
+      lang: es
+    - name: English
+      link: /Zian-Docs/en/
+      lang: en
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Inicio: index.md
+  - Primeros pasos:
+      - Instalación: instalacion.md
+      - Permisos en Youer: permisos.md
+      - Copias de seguridad: copias.md
+  - Zian Core: core/index.md
+  - Zian GTS:
+      - gts/index.md
+      - Comandos: gts/commands.md
+      - Permisos: gts/permissions.md
+      - Configuración: gts/config.md
+  - Zian GUI:
+      - gui/index.md
+      - Comandos: gui/commands.md
+      - Permisos: gui/permissions.md
+      - Configuración: gui/config.md
+  - Zian Manager:
+      - manager/index.md
+      - Comandos: manager/commands.md
+      - Permisos: manager/permissions.md
+      - Configuración: manager/config.md
+  - Zian Mobs:
+      - mobs/index.md
+      - Comandos: mobs/commands.md
+      - Permisos: mobs/permissions.md
+      - Configuración: mobs/config.md
+  - Zian RCT:
+      - rct/index.md
+      - Comandos: rct/commands.md
+      - Permisos: rct/permissions.md
+      - Configuración: rct/config.md
+  - Zian Utilities:
+      - utilities/index.md
+      - Comandos: utilities/commands.md
+      - Permisos: utilities/permissions.md
+      - Configuración: utilities/config.md
+  - Preguntas frecuentes: faq.md
