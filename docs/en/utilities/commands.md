@@ -297,8 +297,10 @@ It is a separate command with its own root, meant for servers that have moved th
 
 | Command | What it does | Who can |
 |---|---|---|
-| `/zianstorage utilities status` | Shows the SQLite storage state. | OP 3 (the console too). A player also needs `zianutilities.breeding.admin` |
-| `/zianstorage utilities retention <historyDays> <inactiveDays>` | Saves how many days the history is kept (7 to 3650) and the data of inactive players (1 to 3650). Cleanup is done afterwards, with the server stopped and with a backup. | OP 3 (the console too). A player also needs `zianutilities.breeding.admin` |
+| `/zianstorage utilities status` | Shows the SQLite storage state. | `zianutilities.admin.storage` (or the parent `zianutilities.admin`). Without LuckPerms: OP 3 (the console too) |
+| `/zianstorage utilities retention <historyDays> <inactiveDays>` | Saves how many days the history is kept (7 to 3650) and the data of inactive players (1 to 3650). Cleanup is done afterwards, with the server stopped and with a backup. | `zianutilities.admin.storage` (or the parent `zianutilities.admin`). Without LuckPerms: OP 3 (the console too) |
+
+From Utilities 0.2.2, the node is `zianutilities.admin.storage` and `zianutilities.breeding.admin` is no longer used. A LuckPerms wildcard (`*`, `zianutilities.*`) does not grant it: give the exact node or the parent `zianutilities.admin`. A `false` still removes it. The `/zianstorage` root is only seen by someone who can use at least one branch. The error messages ("Storage not available", "SQLite is not configured" if you use `retention` without SQLite, "Could not save the storage configuration") are translated into Spanish and English.
 
 !!! warning "Pending"
     Still to document: how the offline migration to SQLite is enabled and run (maintenance tool with the server stopped). The code includes it, but there is no in-game command to launch it.

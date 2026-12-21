@@ -42,7 +42,7 @@ There are three kinds of node:
 | `zianutilities.tragaperras.use` | Everyone | Play the slot machine |
 | `zianutilities.admin.tragaperras` | OP 2 only | Slot machine commands, open its editor and break the block |
 | `zianutilities.breeding.use` | Everyone | `crianza` (and `/crianza`) and accelerating |
-| `zianutilities.breeding.admin` | OP 2 or LuckPerms | `breeding-admin`, the breeding editor and `/zianstorage utilities` (besides OP 3) |
+| `zianutilities.breeding.admin` | OP 2 or LuckPerms | `breeding-admin` and the breeding editor |
 | `zianutilities.admin.breeding` | OP 2 or LuckPerms | Fallback of the previous one: if `breeding.admin` is not defined, the mod looks at this one and at `zianutilities.admin` |
 | `zianutilities.breeding.slots.vip` | OP 2 or LuckPerms (OPs have it). `zianutilities.admin` does not grant it | Gives the number of VIP slots (`vipSlots`) |
 | `zianutilities.breeding.slots.<N>` (1 to 8) | Nobody | Gives N simultaneous breeding slots. It only counts if it is **explicitly** `true` |
@@ -50,6 +50,7 @@ There are three kinds of node:
 | `zianutilities.admin.quests` | OP 2 or LuckPerms | `quest plan` and the pending-reward notices |
 | `zianutilities.admin.rewards` | OP 2 or LuckPerms | `reward status`, `balance` and `inspect` |
 | `zianutilities.admin.riding` | OP 2 or LuckPerms | `vuelo` and `movimiento` |
+| `zianutilities.admin.storage` | OP 3 (without LuckPerms). From Utilities 0.2.2 | `/zianstorage utilities status` and `retention`. The parent `zianutilities.admin` grants it, but a wildcard (`*`, `zianutilities.*`) does not |
 
 The generation commands `generation active` and `generation status`, and `/ZianUtilities quest`, ask for no node: anyone can use them.
 
@@ -59,7 +60,7 @@ The generation commands `generation active` and `generation status`, and `/ZianU
 |---|---|
 | `pase admin premium dar` and `quitar` (Tebex) | OP 4 |
 | `reward testcredit` and the quest test commands `cycle`, `capture accept/assign` and `trial` | OP 3 (besides the Java option that enables them) |
-| `/zianstorage utilities ...` | OP 3 |
+| `/zianstorage utilities ...` (only without LuckPerms; with LuckPerms the node is enough) | OP 3 |
 
 ### Notices to administrators
 
@@ -76,8 +77,8 @@ On Youer, the root of each command is checked with a Bukkit node `minecraft.comm
 
 They are only created if the server has Bukkit. If a player has one of them set to `false` in LuckPerms, it is respected. Administration commands are **never** opened: each one carries its own check.
 
-!!! warning "Pending"
-    Still to confirm: which Youer node is needed for the `/zianstorage` root. The mod registers none for it: it only leaves it available to OP level 3.
+!!! note "`/zianstorage` on Youer"
+    From Utilities 0.2.2, the mod also opens the `/zianstorage` root on Youer and the `utilities` branch checks its permission. You no longer need to give `minecraft.command.zianstorage` by hand.
 
 !!! note "If you use a command whitelist plugin"
     Let the `ZianUtilities` and `crianza` roots through for players, and keep the administration commands closed.

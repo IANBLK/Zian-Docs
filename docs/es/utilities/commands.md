@@ -297,8 +297,10 @@ Es un comando aparte, con raíz propia, pensado para servidores que han pasado l
 
 | Comando | Qué hace | Quién puede |
 |---|---|---|
-| `/zianstorage utilities status` | Muestra el estado del almacenamiento SQLite. | OP 3 (la consola también). A un jugador se le pide además `zianutilities.breeding.admin` |
-| `/zianstorage utilities retention <diasHistorial> <diasInactivos>` | Guarda cuántos días se conserva el historial (7 a 3650) y los datos de jugadores inactivos (1 a 3650). La limpieza se hace después, con el servidor parado y con copia. | OP 3 (la consola también). A un jugador se le pide además `zianutilities.breeding.admin` |
+| `/zianstorage utilities status` | Muestra el estado del almacenamiento SQLite. | `zianutilities.admin.storage` (o el padre `zianutilities.admin`). Sin LuckPerms: OP 3 (la consola también) |
+| `/zianstorage utilities retention <diasHistorial> <diasInactivos>` | Guarda cuántos días se conserva el historial (7 a 3650) y los datos de jugadores inactivos (1 a 3650). La limpieza se hace después, con el servidor parado y con copia. | `zianutilities.admin.storage` (o el padre `zianutilities.admin`). Sin LuckPerms: OP 3 (la consola también) |
+
+A partir de Utilities 0.2.2, el nodo es `zianutilities.admin.storage` y ya no se usa `zianutilities.breeding.admin`. Un comodín de LuckPerms (`*`, `zianutilities.*`) no lo concede: da el nodo exacto o el padre `zianutilities.admin`. Un `false` sí lo quita. La raíz `/zianstorage` solo la ve quien puede usar al menos una rama. Los mensajes de error («Almacenamiento no disponible», «SQLite no está configurado» si usas `retention` sin SQLite, «No se pudo guardar la configuración del almacenamiento») están traducidos al español y al inglés.
 
 !!! warning "Pendiente"
     Falta documentar cómo se activa y se ejecuta la migración fuera de línea a SQLite (herramienta de mantenimiento con el servidor parado). El código la incluye, pero no hay un comando del juego para lanzarla.

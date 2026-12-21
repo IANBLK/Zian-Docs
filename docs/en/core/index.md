@@ -67,16 +67,19 @@ When a mod uses SQLite, this is what appears inside the world folder:
 
 ## The `/zianstorage` command
 
-Zian Core registers no commands. The `/zianstorage` command is registered by **GTS, Manager, RCT and Utilities** (Mobs does not have it). Each mod is used with its own name after it:
+Zian Core registers no commands. The `/zianstorage` command is registered by **GTS, Manager, Mobs, RCT and Utilities** (Mobs, from 0.4.1). Each mod is used with its own name after it:
 
 ```text
 /zianstorage gts status
 /zianstorage manager status
+/zianstorage mobs status
 /zianstorage rct status
 /zianstorage utilities status
 ```
 
 `status` says whether that mod uses normal files (`mode=legacy`) or SQLite (`mode=sqlite`). With SQLite active, `retention <historyDays> <inactiveDays>` saves the cleanup periods. Each mod's permissions are on its Permissions page; in GTS, for example, it is [`ziangts.admin.storage`](../gts/permissions.md).
 
+From GTS 1.1.1, Manager 0.4.1, Mobs 0.4.1, RCT 0.3.1 and Utilities 0.2.2, the `/zianstorage` root no longer requires OP 3 by itself: only someone who can use at least one branch sees it. A player without permission does not see the command. Each branch checks its own permission.
+
 !!! note "The other mods"
-    The `/zianstorage` permission for Manager, RCT and Utilities depends on each mod. See their Permissions page.
+    The `/zianstorage` permission for Manager, Mobs, RCT and Utilities depends on each mod. See their Permissions page.

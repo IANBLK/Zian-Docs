@@ -227,8 +227,11 @@ The mod creates and maintains them. Do not edit them.
 
 Backups the mod creates by itself before delicate operations: `config-before-*.json` (when migrating `config.json` from an old version and before importing from Manager), `tuning-before-beta4.json`, `tuning-before-beta6.json`, `companions.json.before-shadow-upgrades.json` and `stats-season-<n>.json` (when closing a season). If `stats.json` is damaged, it sets it aside as `stats-corrupt-<date>.json` and starts empty.
 
+!!! note "Storage (`<world>/zian-storage/`)"
+    From Mobs 0.4.1, `/zianstorage mobs retention` saves the periods in `<world>/zian-storage/storage.properties` (keys `mobs.history-days` and `mobs.inactive-days`). `retention` fails if SQLite is not configured. Player logins and logouts are recorded for the cleanup of inactive players.
+
 !!! warning "Pending"
-    I could not confirm the contents of `<world>/zian-storage/` (`storage.properties` and the files of the optional database storage). The mod only uses it if you enable it through its explicit maintenance.
+    I could not confirm the rest of the contents of `<world>/zian-storage/` (the files of the optional database storage). The mod only uses it if you enable it through its explicit maintenance.
 
 ## In-game editors
 

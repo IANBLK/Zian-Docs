@@ -44,7 +44,7 @@ It is created with the default values the first time. It is written safely (to a
 | `profiles.<profile>.medals[].color` | text (optional) | no color | Medal color (maximum 16 characters). |
 | `profiles.<profile>.medals[].order` | number | 0 to 9 | Position in the Medal Case. Unique and not negative. |
 | `profiles.<profile>.giveMedalItem` | yes/no | `false` | Reserved. It is a key with no effect: it is validated but does nothing, whatever you set. |
-| `messages.capUnlocked` | text | `"Has desbloqueado el nivel {cap}."` | Only accepts `{cap}`. It is validated on load, but the mod does not show this message: changing it has no visible effect. |
+| `messages.capUnlocked` | text | `"Has desbloqueado el nivel {cap}."` | Only accepts `{cap}`. From RCT 0.3.1 it is sent when you win a battle that raises your level cap, with `{cap}` = the new cap. |
 | `messages.medalObtained` | text | `"Has obtenido {medal}."` | Message when a medal is won. Only accepts `{medal}`. |
 | `messages.reloadSuccess` | text | `"Configuración de Zian RCT recargada correctamente."` | Message after a successful reload. No placeholders allowed. |
 | `messages.currentCap` | text | `"Tu tope de nivel actual es {cap}."` | Reply of `/zianrct cap get`. Only accepts `{cap}`. |
@@ -471,6 +471,6 @@ After saving, the editor asks you to wait for the reload, and then you create th
 |---|---|---|
 | Prizes | `config/zianrct/config-backups/` | A copy is saved before every prize change. The last 10 are kept. |
 | Prize change log | `config/zianrct/config-changes.jsonl` | Who changed what. |
-| Custom trainers and formats | — | Saved safely (temporary file and replace), but **without a backup**. Make your own copies of `zianrct-custom-trainers.json` and `zianrct-trainer-options.json`. |
+| Custom trainers and formats | `config/zianrct/config-backups/` | From RCT 0.3.1, a copy is made in that folder before saving `zianrct-custom-trainers.json` and `zianrct-trainer-options.json`. The last 10 are kept. They used to be saved safely but without a copy: on earlier versions, make your own copies. |
 
 NPC manager actions and manual confirmations are written to the server log with the `[ZIAN-AUDIT]` tag.

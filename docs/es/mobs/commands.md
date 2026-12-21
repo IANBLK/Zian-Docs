@@ -104,6 +104,17 @@ Necesitan `zianmobs.admin.stats` (OP 2). Los de holograma solo los puede usar un
 
 Puedes tener hasta 16 hologramas.
 
+## Almacenamiento (admin)
+
+A partir de Mobs 0.4.1, Mobs tiene la rama `mobs` de `/zianstorage`, la raíz que comparten GTS, Manager, Mobs, RCT y Utilities. Necesita `zianmobs.admin.storage`; sin LuckPerms, OP 3. Un comodín de LuckPerms no concede ese nodo: pon el nodo exacto.
+
+| Comando | Qué hace |
+|---|---|
+| `/zianstorage mobs status` | Muestra el estado del almacenamiento de Mobs. |
+| `/zianstorage mobs retention <díasHistorial> <díasInactivo>` | Guarda cuánto tiempo se conserva el historial (7 a 3650 días) y cuántos días sin conectarse hacen inactivo a un jugador (1 a 3650). Solo funciona si SQLite está configurado. |
+
+Los mensajes de error («Almacenamiento no disponible», «SQLite no está configurado» si usas `retention` sin SQLite, «No se pudo guardar la configuración del almacenamiento») están traducidos al español y al inglés.
+
 ## Acceso a compañeros
 
 Necesitan `zianmobs.admin.companions` (OP 2). Los compañeros no se consiguen solos: un administrador los desbloquea.

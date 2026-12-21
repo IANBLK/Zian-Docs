@@ -4,6 +4,13 @@ Zian GTS is a Pokémon market (GTS) for servers with Cobblemon. Players list Pok
 
 Every purchase goes through an operations journal: if the server crashes in the middle of an operation, the market locks and the administrator reviews what happened before reopening it. The market limits (offers per player, expiry, prices) are changed in game.
 
+## Next version 1.1.1
+
+!!! note "In preparation"
+    This version is not published yet. The following arrives with it.
+
+- Only `/zianstorage gts` changes: the root no longer requires OP 3 by itself, the `gts` branch checks `ziangts.admin.storage` (without LuckPerms, OP 3), a wildcard does not grant that node and on Youer the mod opens the root. See [Commands](commands.md#storage) and [Permissions](permissions.md).
+
 ## What's new in 1.1.0
 
 - Market operations are written to a **journal** (append-only, with checksums and checkpoints) on SQLite. If the journal is damaged, the market switches to **read-only** instead of carrying on.

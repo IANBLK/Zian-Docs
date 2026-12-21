@@ -104,6 +104,17 @@ They need `zianmobs.admin.stats` (OP 2). The hologram ones can only be used by a
 
 You can have up to 16 holograms.
 
+## Storage (admin)
+
+From Mobs 0.4.1, Mobs has the `mobs` branch of `/zianstorage`, the root shared by GTS, Manager, Mobs, RCT and Utilities. It needs `zianmobs.admin.storage`; without LuckPerms, OP 3. A LuckPerms wildcard does not grant that node: set the exact node.
+
+| Command | What it does |
+|---|---|
+| `/zianstorage mobs status` | Shows the state of Mobs' storage. |
+| `/zianstorage mobs retention <historyDays> <inactiveDays>` | Saves how long history is kept (7 to 3650 days) and how many days without logging in make a player inactive (1 to 3650). Only works if SQLite is configured. |
+
+The error messages ("Storage not available", "SQLite is not configured" if you use `retention` without SQLite, "Could not save the storage configuration") are translated into Spanish and English.
+
 ## Companion access
 
 They need `zianmobs.admin.companions` (OP 2). Companions are not obtained on their own: an administrator unlocks them.

@@ -13,6 +13,19 @@ Everything is set up with JSON files and, above all, with **in-game editors** th
 !!! note "Language"
     The in-game texts exist in Spain Spanish (`es_es`), Mexican Spanish (`es_mx`) and English (`en_us`).
 
+## Next version 0.2.2
+
+!!! note "In preparation"
+    This version is not published yet. The following arrives with it.
+
+- Only `/zianstorage utilities` changes: it has its own node, `zianutilities.admin.storage` (it no longer uses `zianutilities.breeding.admin`), and its error messages are translated. See [Commands](commands.md#storage-sqlite) and [Permissions](permissions.md).
+- On Youer, the mod opens the `/zianstorage` root and each branch checks its own permission.
+
+## What's new in 0.2.1
+
+- Text placement fixes: the gacha editor header no longer covers the Undo button, "Save text" fits its button, and the global quests card and the slot machine editor help display correctly.
+- The supported Cobblemon Raid Dens range starts at 0.14.10.
+
 ## What's new in 0.2.0
 
 - **Battle pass** with 200 levels, a daily XP cap, double XP in the final days, paid extra levels with an editable loot table and Tebex commands. Configured in game.
@@ -50,7 +63,7 @@ Everything is set up with JSON files and, above all, with **in-game editors** th
     Use **0.14.10**. Versions 0.14.8 and 0.14.9 are broken and must not be used. 0.14.10 also needs **Cloth Config** installed on the server and the clients.
 
 !!! note "Tested environment"
-    Zian Utilities 0.2.0 was tested with NeoForge 21.1.268 (Youer 1050), Cobblemon 1.8.4, Kotlin for Forge 5.13, GeckoLib 4.9.6 and Architectury 13.0.12.
+    Zian Utilities 0.2.1 was tested with NeoForge 21.1.268 (Youer 1050), Cobblemon 1.8.4, Kotlin for Forge 5.13, GeckoLib 4.9.6 and Architectury 13.0.12.
 
 !!! note "Without AveCoins"
     If AveCoins is missing or its wallet is not compatible, only the features that use currencies are switched off and the reason is written to the log. The rest of the mod works.

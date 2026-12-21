@@ -28,6 +28,15 @@ Zian Mobs adds animated creatures and bosses, combat zones with waves, personal 
 
 This guide describes version **0.4.0**. Cobblemon, MythicMobs and ModelEngine are not needed.
 
+## Next version 0.4.1
+
+!!! note "In preparation"
+    This version is not published yet. The following arrives with it.
+
+- Mobs has `/zianstorage mobs status` and `/zianstorage mobs retention`, with the node `zianmobs.admin.storage` (without LuckPerms, OP 3). See [Commands](commands.md#storage-admin).
+- On Youer, the mod opens the `/zianstorage` root and each branch checks its own permission.
+- On the companions screen, the text on the right no longer covers the buttons: lines that do not fit are left out.
+
 ## What's new in 0.4.0
 
 - Two new bosses, **Frostmaw** (Alpha Yeti) and **Zelvadia** (a dragon with sleep, flight, knockdown and vulnerability). They are added to existing worlds without overwriting any ids you already have, and their attacks are editable in game.

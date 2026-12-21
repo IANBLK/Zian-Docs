@@ -191,7 +191,7 @@ Need `zianmanager.admin.streamer` · OP 2. Rewards, fixed rewards and redemption
 
 ## SQLite storage (admin)
 
-This command belongs to the `/zianstorage` root, which several Zian mods share. It needs **OP level 3** (LuckPerms cannot skip that level) and also `zianmanager.admin`.
+This command belongs to the `/zianstorage` root, which several Zian mods share. From Manager 0.4.1 it needs `zianmanager.admin` and, without LuckPerms, **OP level 2** (OP 3 is no longer needed). A LuckPerms wildcard does not grant that node: set the exact node. A `false` still removes it.
 
 | Command | What it does |
 |---|---|

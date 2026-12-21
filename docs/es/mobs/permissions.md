@@ -25,6 +25,7 @@ Los nodos `zianmobs.admin.companions` y `zianmobs.admin.stats` cuelgan de `zianm
 | `zianmobs.admin` | OP 2 | Panel de administración (`/zianmobs`), `reload`, `mob`, `loot`, `zone`, `review`, `resolve`, ajustes de compañeros y todo lo que cuelga de los dos nodos siguientes. |
 | `zianmobs.admin.companions` | OP 2 (o `zianmobs.admin` en `true`) | `/zianmobs companion grant`, `revoke` y `status`. |
 | `zianmobs.admin.stats` | OP 2 (o `zianmobs.admin` en `true`) | `/zianmobs stats …`: reinicio de temporada, ver jugadores y hologramas del ranking. |
+| `zianmobs.admin.storage` | OP 3 | A partir de Mobs 0.4.1: `/zianstorage mobs status` y `retention`. Ningún comodín lo concede: hay que darlo exacto. |
 | `zianmobs.top` | Todos | `/zianmobs top` y la pantalla del ranking. |
 | `zianmobs.loot` | Todos | `/zianmobs rewards` y `/zianmobs pending`. |
 | `zianmobs.companions.open` | Todos | `/zianmobs companions`, `/companions`, `/ziancompanions` y `/companeros`. También renombrar y mejorar los compañeros desbloqueados. |
@@ -51,6 +52,9 @@ En Youer (NeoForge con Bukkit), el comando raíz también pasa por el sistema de
 
 Estos nodos nunca dan permisos de administración. Si en LuckPerms los pones en `false` para un grupo, ese grupo no podrá usar el comando.
 
+!!! note "`/zianstorage` en Youer"
+    A partir de Mobs 0.4.1, el mod abre también la raíz `/zianstorage` en Youer y la rama `mobs` comprueba `zianmobs.admin.storage` (sin LuckPerms, OP 3). Ya no hace falta dar `minecraft.command.zianstorage` a mano.
+
 !!! tip "Si tu servidor bloquea comandos por defecto"
     Algunos servidores deniegan todos los `minecraft.command.*`. En ese caso pon esos cuatro nodos en `true` para el grupo `default`, como en el ejemplo de abajo.
 
@@ -74,6 +78,7 @@ lp group moderador permission set zianmobs.admin.stats true
 
 # Administradores: todo (el panel, zonas, loot y lo anterior)
 lp group admin permission set zianmobs.admin true
+lp group admin permission set zianmobs.admin.storage true
 ```
 
 Para quitarle algo a un grupo, pon el nodo en `false`. Por ejemplo, para que los jugadores no vean el ranking:

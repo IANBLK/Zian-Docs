@@ -42,7 +42,7 @@ Hay tres tipos de nodo:
 | `zianutilities.tragaperras.use` | Todos | Jugar en la tragaperras |
 | `zianutilities.admin.tragaperras` | Solo OP 2 | Comandos de tragaperras, abrir su editor y romper el bloque |
 | `zianutilities.breeding.use` | Todos | `crianza` (y `/crianza`) y acelerar |
-| `zianutilities.breeding.admin` | OP 2 o LuckPerms | `breeding-admin`, el editor de crianza y `/zianstorage utilities` (además de OP 3) |
+| `zianutilities.breeding.admin` | OP 2 o LuckPerms | `breeding-admin` y el editor de crianza |
 | `zianutilities.admin.breeding` | OP 2 o LuckPerms | Respaldo del anterior: si `breeding.admin` no está definido, el mod mira este y `zianutilities.admin` |
 | `zianutilities.breeding.slots.vip` | OP 2 o LuckPerms (los OP lo tienen). `zianutilities.admin` no lo concede | Da el número de ranuras VIP (`vipSlots`) |
 | `zianutilities.breeding.slots.<N>` (1 a 8) | Nadie | Da N ranuras de crianza a la vez. Solo cuenta si está en `true` **de forma explícita** |
@@ -50,6 +50,7 @@ Hay tres tipos de nodo:
 | `zianutilities.admin.quests` | OP 2 o LuckPerms | `quest plan` y los avisos de recompensas pendientes |
 | `zianutilities.admin.rewards` | OP 2 o LuckPerms | `reward status`, `balance` e `inspect` |
 | `zianutilities.admin.riding` | OP 2 o LuckPerms | `vuelo` y `movimiento` |
+| `zianutilities.admin.storage` | OP 3 (sin LuckPerms). A partir de Utilities 0.2.2 | `/zianstorage utilities status` y `retention`. Lo concede el padre `zianutilities.admin`, pero no un comodín (`*`, `zianutilities.*`) |
 
 Los comandos de generaciones `generation active` y `generation status`, y `/ZianUtilities quest`, no piden ningún nodo: los puede usar cualquiera.
 
@@ -59,7 +60,7 @@ Los comandos de generaciones `generation active` y `generation status`, y `/Zian
 |---|---|
 | `pase admin premium dar` y `quitar` (Tebex) | OP 4 |
 | `reward testcredit` y los comandos de prueba de misiones `cycle`, `capture accept/assign` y `trial` | OP 3 (además de la opción de Java que los activa) |
-| `/zianstorage utilities ...` | OP 3 |
+| `/zianstorage utilities ...` (solo sin LuckPerms; con LuckPerms basta el nodo) | OP 3 |
 
 ### Avisos a los administradores
 
@@ -76,8 +77,8 @@ En Youer, la raíz de cada comando se comprueba con un nodo de Bukkit `minecraft
 
 Solo se crean si el servidor tiene Bukkit. Si un jugador tiene uno de ellos en `false` en LuckPerms, se respeta. **Nunca** se abren los comandos de administración: cada uno lleva su propia comprobación.
 
-!!! warning "Pendiente"
-    Falta confirmar qué nodo de Youer hace falta para la raíz `/zianstorage`. El mod no registra ninguno para ella: solo la deja disponible a OP de nivel 3.
+!!! note "`/zianstorage` en Youer"
+    A partir de Utilities 0.2.2, el mod abre también la raíz `/zianstorage` en Youer y la rama `utilities` comprueba su permiso. Ya no hace falta dar `minecraft.command.zianstorage` a mano.
 
 !!! note "Si usas un plugin de lista blanca de comandos"
     Deja pasar las raíces `ZianUtilities` y `crianza` para los jugadores, y mantén cerrados los comandos de administración.

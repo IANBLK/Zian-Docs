@@ -5,7 +5,7 @@
 Prueba por orden:
 
 1. **¿Está el mod en el servidor?** Mira el registro del arranque. Si falta una dependencia, el mod no carga. Dependencias en [Instalación](instalacion.md).
-2. **¿Es un administrador sin OP?** En Youer, un comando raíz sin permiso de Bukkit es solo para OP. Los mods Zian lo abren para todos (`minecraft.command.ziangts`, `minecraft.command.ZianGui`…), pero un comando como `/zianstorage` no. Mira [Permisos en Youer](permisos.md).
+2. **¿Es un administrador sin OP?** En Youer, un comando raíz sin permiso de Bukkit es solo para OP. Los mods Zian lo abren para todos (`minecraft.command.ziangts`, `minecraft.command.ZianGui`…). `/zianstorage` también, pero solo a partir de GTS 1.1.1, Manager 0.4.1, Mobs 0.4.1, RCT 0.3.1 y Utilities 0.2.2. Mira [Permisos en Youer](permisos.md).
 3. **¿Alguien puso un `false`?** Un `false` en LuckPerms sobre el nodo del comando o sobre un `minecraft.command.<comando>` lo oculta. Para GTS, un `ziangts.use false` también.
 4. **¿Es un atajo?** `/gts` solo existe si ningún otro mod tiene ese comando, y `/zgui` igual. Usa `/ZianGTS` y `/ZianGui`.
 5. **¿Hay un plugin que bloquea comandos?** Un plugin de lista blanca de comandos puede ocultar los comandos públicos. Permite sus raíces y deja restringida la administración.
@@ -15,7 +15,7 @@ Prueba por orden:
 - **Zian GUI:** `zian.gui.edit` y `zian.gui.reload` **no se dan con LuckPerms**: hace falta ser OP de nivel 4. LuckPerms solo puede quitarlos.
 - **Manager y Mobs:** en sus nodos de administración, un `true` que viene de un comodín (`*`, `zianmanager.*`, `zianmobs.*`) no cuenta. Pon el nodo exacto (`zianmanager.admin`, `zianmobs.admin`).
 - **GTS:** si el grupo tiene `ziangts.use false`, se deniega todo, también la administración.
-- **GTS en Youer:** `/zianstorage` necesita además `minecraft.command.zianstorage`.
+- **`/zianstorage`:** a partir de GTS 1.1.1, Manager 0.4.1, Mobs 0.4.1, RCT 0.3.1 y Utilities 0.2.2, el mod abre la raíz en Youer y cada rama comprueba su permiso: ya no hace falta dar `minecraft.command.zianstorage` a mano. Un comodín de LuckPerms no concede los nodos de administración de `/zianstorage` (GTS, Mobs, Utilities y Manager): pon el nodo exacto. Un `false` sí lo quita.
 - **LuckPerms no responde:** si está instalado pero no puede dar respuesta, los mods deniegan. Mira el registro.
 - **Grupo equivocado:** comprueba con `lp user <jugador> permission check <nodo>` que el nodo le llega y qué grupo se lo da.
 
