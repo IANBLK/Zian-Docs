@@ -23,6 +23,15 @@ Además incluye **misiones por pasos entre NPC**, **apodos** con filtro de palab
 - Si instalas Lootr, los cofres de Zian Manager quedan fuera de su conversión de cofres.
 - Esta guía corresponde a la versión **0.4.0** (publicada en CurseForge), probada con NeoForge 21.1.268 (Youer 1050).
 
+## Próxima versión 0.4.1
+
+!!! note "En preparación"
+    Esta versión aún no está publicada. Lo siguiente llega con ella.
+
+- `/zianstorage manager` pide `zianmanager.admin` y, sin LuckPerms, OP 2 (ya no hace falta OP 3). Un comodín de LuckPerms no concede ese nodo. En Youer, el mod abre la raíz `/zianstorage`.
+- El editor de loot dice «1 objeto por entrega» en singular.
+- Los avisos para administradores llegan a los OP y también a quien tenga `zianmanager.admin` por LuckPerms.
+
 ## Novedades de la versión 0.4.0
 
 - **Modo streamer** con Twitch: varios canales, canjes de puntos, pesos de los premios con porcentaje (se editan con -/+), premios fijos, sorteo, aviso de directo con botón para abrirlo y vinculación de cuenta por código.

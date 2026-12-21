@@ -64,7 +64,7 @@ Cambia `GTS-ABCD1234` por la referencia que te muestre `/ZianGTS recovery`. Al t
 
 ## Almacenamiento
 
-El comando `/zianstorage` lo comparten GTS, Manager, RCT y Utilities (Mobs no lo tiene). Sirve para el modo opcional de almacenamiento SQLite; en la configuración por defecto, `status` responde `mode=legacy`.
+El comando `/zianstorage` lo comparten GTS, Manager, Mobs, RCT y Utilities (Mobs, a partir de la 0.4.1). Sirve para el modo opcional de almacenamiento SQLite; en la configuración por defecto, `status` responde `mode=legacy`.
 
 | Comando | Qué hace | Quién puede |
 |---|---|---|
@@ -77,6 +77,8 @@ Ejemplo:
 /zianstorage gts status
 /zianstorage gts retention 90 30
 ```
+
+A partir de GTS 1.1.1, la raíz `/zianstorage` ya no exige OP 3 por sí misma: solo la ve quien puede usar al menos una rama, y la rama `gts` mira `ziangts.admin.storage`. Sin LuckPerms, hace falta OP 3 (la consola también). Un comodín de LuckPerms no concede ese nodo: pon el nodo exacto. Un `false` sí lo quita.
 
 ## En Youer
 

@@ -29,6 +29,15 @@ Everything is set up with JSON files and in-game screens. No code is needed.
 !!! note "Server and client"
     Every dependency is marked as "both sides". Players need Zian RCT and its required dependencies installed to join and to see the Medal Case and the editors.
 
+## Next version 0.3.1
+
+!!! note "In preparation"
+    This version is not published yet. The following arrives with it.
+
+- When custom trainers (`zianrct-custom-trainers.json`) and trainer options (`zianrct-trainer-options.json`) are saved, a copy is first made in `config/zianrct/config-backups` (the last 10 are kept), just like with rewards.
+- `messages.capUnlocked` is now sent: when you win a battle that raises your level cap, you get that message with `{cap}` = the new cap.
+- `/zianstorage rct` only asks for `zianrct.admin.storage` (before, OP 3 as well). On Youer, the mod opens the `/zianstorage` root. The error messages are translated.
+
 ## What's new in 0.3.0
 
 - The reward journal moves to a per-player format. OPs get a warning when it reaches 50% and 80% of its limit.

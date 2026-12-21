@@ -14,8 +14,8 @@ Every time someone uses a command or an action in the NPC manager, the mod check
 !!! note "Two nodes that are not checked"
     `zianrct.battle` and `zianrct.legendary.claim` are registered, but the mod always treats them as allowed without asking LuckPerms. Setting them to `false` has no effect.
 
-!!! warning "`/zianstorage` is separate"
-    The `/zianstorage` root requires **OP level 3**, and LuckPerms cannot bypass that requirement. The `rct` branch also needs `zianrct.admin.storage`.
+!!! note "`/zianstorage` is separate"
+    From RCT 0.3.1, the `rct` branch of `/zianstorage` only looks at `zianrct.admin.storage`: with LuckPerms the node is enough, and without LuckPerms OP 3 is needed. It used to ask for OP 3 and the node.
 
 ## Permissions on Youer
 
@@ -23,8 +23,8 @@ On startup, the mod registers the nodes `minecraft.command.zianrct`, `minecraft.
 
 If you denied `minecraft.command.*` globally on your server, grant these four again to the relevant groups.
 
-!!! warning "Pending"
-    `/zianstorage` is not among the Youer nodes the mod registers. It still needs to be checked on a real server whether Youer blocks it.
+!!! note "`/zianstorage` on Youer"
+    From RCT 0.3.1, the mod also opens the `/zianstorage` root on Youer and the `rct` branch checks its permission. You no longer need to give `minecraft.command.zianstorage` by hand.
 
 ## Player nodes
 
@@ -64,7 +64,7 @@ By default, all of them require **OP 2**.
 | `zianrct.admin.npc.move` | OP 2 | Moving an NPC to your block. |
 | `zianrct.admin.npc.configure` | OP 2 | Changing a trainer's battle format (singles or doubles). |
 | `zianrct.admin.npc.delete` | OP 2 | Deleting an NPC. |
-| `zianrct.admin.storage` | OP 2 | The `rct` branch of `/zianstorage` (OP 3 is also needed). |
+| `zianrct.admin.storage` | OP 3 | The `rct` branch of `/zianstorage`. |
 
 !!! tip "The NPC manager needs two nodes"
     To use an action in the manager you need `zianrct.admin.npc.edit` **and** that action's node. For example, to place an NPC: `zianrct.admin.npc.edit` and `zianrct.admin.npc.spawn`.

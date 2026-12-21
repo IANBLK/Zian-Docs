@@ -28,6 +28,15 @@ Zian Mobs añade a tu servidor criaturas y jefes animados, zonas de combate con 
 
 La versión que describe esta guía es la **0.4.0**. Cobblemon, MythicMobs y ModelEngine no hacen falta.
 
+## Próxima versión 0.4.1
+
+!!! note "En preparación"
+    Esta versión aún no está publicada. Lo siguiente llega con ella.
+
+- Mobs tiene `/zianstorage mobs status` y `/zianstorage mobs retention`, con el nodo `zianmobs.admin.storage` (sin LuckPerms, OP 3). Mira [Comandos](commands.md#almacenamiento-admin).
+- En Youer, el mod abre la raíz `/zianstorage` y cada rama comprueba su permiso.
+- En la pantalla de compañeros, el texto de la derecha ya no pisa los botones: las líneas que no caben se omiten.
+
 ## Novedades de la versión 0.4.0
 
 - Dos jefes nuevos, **Frostmaw** (Yeti Alfa) y **Zelvadia** (dragón con sueño, vuelo, derribo y vulnerabilidad). Se añaden a los mundos existentes sin pisar los identificadores que ya tengas, y sus ataques se editan en el juego.

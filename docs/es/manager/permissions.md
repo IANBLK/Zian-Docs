@@ -19,9 +19,8 @@ LuckPerms se detecta solo, tanto si está instalado como mod de NeoForge como si
 !!! note "Comandos y pantallas piden cosas distintas"
     Los comandos `apodo`, `mision`, `skin` y `streamer` piden solo su nodo (`admin.nick`, `admin.quests`, `admin.skins`, `admin.streamer`). Las **pantallas del panel** piden además `zianmanager.admin`. Para que un moderador use el panel de apodos hacen falta los dos nodos.
 
-!!! warning "Tres comprobaciones que LuckPerms no puede conceder"
+!!! warning "Dos comprobaciones que LuckPerms no puede conceder"
     - `zianmanager.admin.quest-commands` y `zianmanager.admin.npc-commands` exigen **OP nivel 4**. Un `true` de LuckPerms (ni siquiera `*`) no basta; un `false` sí lo quita.
-    - `/zianstorage` exige **OP nivel 3** y LuckPerms no puede saltarse ese requisito.
 
 ## Nodos de jugador
 
@@ -69,8 +68,8 @@ Al terminar de arrancar, si detecta Bukkit, el mod registra los nodos `minecraft
 
 Si en tu servidor negaste `minecraft.command.*` de forma general, concede de nuevo esos dos nodos a todos.
 
-!!! warning "Pendiente"
-    `/zianstorage` no figura entre los nodos de Youer que registra el mod. Falta comprobar en un servidor real si Youer lo bloquea para operadores.
+!!! note "`/zianstorage` en Youer"
+    A partir de Manager 0.4.1, el mod abre también la raíz `/zianstorage` en Youer y la rama `manager` comprueba `zianmanager.admin` (sin LuckPerms, OP 2). Ya no hace falta dar `minecraft.command.zianstorage` a mano.
 
 ## Ejemplo para un servidor típico
 

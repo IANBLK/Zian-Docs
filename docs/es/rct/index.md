@@ -29,6 +29,15 @@ Todo se configura con archivos JSON y con pantallas dentro del juego. No hace fa
 !!! note "Servidor y cliente"
     Todas las dependencias están marcadas como «ambos lados». Los jugadores necesitan instalar Zian RCT y sus dependencias obligatorias para entrar y para ver el Medallero y los editores.
 
+## Próxima versión 0.3.1
+
+!!! note "En preparación"
+    Esta versión aún no está publicada. Lo siguiente llega con ella.
+
+- Al guardar los entrenadores propios (`zianrct-custom-trainers.json`) y las opciones de entrenadores (`zianrct-trainer-options.json`) se hace antes una copia en `config/zianrct/config-backups` (se guardan las 10 últimas), igual que con las recompensas.
+- `messages.capUnlocked` ya se envía: al ganar un combate que sube tu tope de nivel, recibes ese mensaje con `{cap}` = el tope nuevo.
+- `/zianstorage rct` solo pide `zianrct.admin.storage` (antes, además, OP 3). En Youer, el mod abre la raíz `/zianstorage`. Los mensajes de error están traducidos.
+
 ## Novedades de la versión 0.3.0
 
 - El diario de premios pasa a un formato por jugador. Los OP reciben un aviso cuando llega al 50 % y al 80 % de su límite.

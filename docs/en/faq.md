@@ -5,7 +5,7 @@
 Try in order:
 
 1. **Is the mod on the server?** Check the startup log. If a dependency is missing, the mod does not load. Dependencies in [Installation](install.md).
-2. **Is it an administrator without OP?** On Youer, a root command without a Bukkit permission is OP-only. The Zian mods open it to everyone (`minecraft.command.ziangts`, `minecraft.command.ZianGui`…), but a command such as `/zianstorage` is not. See [Permissions on Youer](permissions.md).
+2. **Is it an administrator without OP?** On Youer, a root command without a Bukkit permission is OP-only. The Zian mods open it to everyone (`minecraft.command.ziangts`, `minecraft.command.ZianGui`…). `/zianstorage` too, but only from GTS 1.1.1, Manager 0.4.1, Mobs 0.4.1, RCT 0.3.1 and Utilities 0.2.2. See [Permissions on Youer](permissions.md).
 3. **Did someone set a `false`?** A `false` in LuckPerms on the command's node or on a `minecraft.command.<command>` hides it. For GTS, `ziangts.use false` does too.
 4. **Is it a shortcut?** `/gts` only exists if no other mod has that command, and the same goes for `/zgui`. Use `/ZianGTS` and `/ZianGui`.
 5. **Is a plugin blocking commands?** A command whitelist plugin can hide the public commands. Allow their roots and keep administration restricted.
@@ -15,7 +15,7 @@ Try in order:
 - **Zian GUI:** `zian.gui.edit` and `zian.gui.reload` **are not given by LuckPerms**: you must be OP level 4. LuckPerms can only take them away.
 - **Manager and Mobs:** in their administration nodes, a `true` that comes from a wildcard (`*`, `zianmanager.*`, `zianmobs.*`) does not count. Set the exact node (`zianmanager.admin`, `zianmobs.admin`).
 - **GTS:** if the group has `ziangts.use false`, everything is denied, administration too.
-- **GTS on Youer:** `/zianstorage` also needs `minecraft.command.zianstorage`.
+- **`/zianstorage`:** from GTS 1.1.1, Manager 0.4.1, Mobs 0.4.1, RCT 0.3.1 and Utilities 0.2.2, the mod opens the root on Youer and each branch checks its own permission: you no longer need to give `minecraft.command.zianstorage` by hand. A LuckPerms wildcard does not grant the `/zianstorage` administration nodes (GTS, Mobs, Utilities and Manager): set the exact node. A `false` still removes it.
 - **LuckPerms does not respond:** if it is installed but cannot give an answer, the mods deny. Check the log.
 - **Wrong group:** check with `lp user <player> permission check <node>` that the node reaches them and which group gives it.
 

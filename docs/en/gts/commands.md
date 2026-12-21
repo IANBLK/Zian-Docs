@@ -64,7 +64,7 @@ Replace `GTS-ABCD1234` with the reference shown by `/ZianGTS recovery`. When fin
 
 ## Storage
 
-The `/zianstorage` command is shared by GTS, Manager, RCT and Utilities (Mobs does not have it). It is used for the optional SQLite storage mode; with the default setup, `status` answers `mode=legacy`.
+The `/zianstorage` command is shared by GTS, Manager, Mobs, RCT and Utilities (Mobs, from 0.4.1). It is used for the optional SQLite storage mode; with the default setup, `status` answers `mode=legacy`.
 
 | Command | What it does | Who can |
 |---|---|---|
@@ -77,6 +77,8 @@ Example:
 /zianstorage gts status
 /zianstorage gts retention 90 30
 ```
+
+From GTS 1.1.1, the `/zianstorage` root no longer requires OP 3 by itself: only someone who can use at least one branch sees it, and the `gts` branch checks `ziangts.admin.storage`. Without LuckPerms, OP 3 is needed (the console too). A LuckPerms wildcard does not grant that node: set the exact node. A `false` still removes it.
 
 ## On Youer
 

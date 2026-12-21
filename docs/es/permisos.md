@@ -30,7 +30,7 @@ La consola (y los bloques de comandos) **siempre puede** ejecutar los comandos d
 | Nivel | Se usa en los mods Zian para |
 |---|---|
 | OP 2 | Casi toda la administración: recargar configuración, abrir editores, recuperación. |
-| OP 3 | La raíz `/zianstorage` (GTS, Manager, RCT y Utilities) y, en Utilities, los comandos de prueba de misiones. |
+| OP 3 | Respaldo sin LuckPerms de las ramas de `/zianstorage` de GTS, Mobs, RCT y Utilities (Manager: OP 2) y, en Utilities, los comandos de prueba de misiones. |
 | OP 4 | Zian GUI (editor y recargado), los comandos que ejecutan otros comandos como OP (comandos de NPC y de misiones de Manager) y `pase admin premium dar` y `quitar` (Tebex) de Utilities. |
 
 Con `op NombreDelAdmin`, el nivel que recibe lo marca `op-permission-level` en `server.properties` (en vanilla, 4 por defecto).
@@ -51,7 +51,7 @@ Youer pone a cada comando raíz un permiso de Bukkit con la forma `minecraft.com
 Esto solo abre el **comando raíz**. Los subcomandos de administración siguen protegidos por los nodos de cada mod. Un `false` explícito en LuckPerms sobre uno de estos nodos sigue funcionando para cerrar un comando a un grupo.
 
 !!! note "Otros comandos raíz"
-    Un comando raíz que **no** aparezca en la tabla (por ejemplo `/zianstorage`) sigue siendo solo para OP en Youer. Si quieres que un administrador sin OP lo use, necesita además `minecraft.command.zianstorage`. Mira la [página de permisos de GTS](gts/permissions.md).
+    Un comando raíz que **no** aparezca en la tabla sigue siendo solo para OP en Youer. `/zianstorage` es un caso aparte: a partir de GTS 1.1.1, Manager 0.4.1, Mobs 0.4.1, RCT 0.3.1 y Utilities 0.2.2, los cinco mods abren la raíz (`minecraft.command.zianstorage`) y cada rama comprueba su propio permiso, así que ya no hace falta dar ese nodo a mano. Mira la [página de permisos de GTS](gts/permissions.md).
 
 ## Resumen: administración de cada mod
 
@@ -60,9 +60,9 @@ Esto solo abre el **comando raíz**. Los subcomandos de administración siguen p
 | Zian GTS | `/ZianGTS` (`/gts`) | No hay padre. Son nodos sueltos: `ziangts.admin.recovery`, `ziangts.admin.recovery.resolve`, `ziangts.admin.reload`, `ziangts.admin.editor`, `ziangts.admin.storage` | OP 2 (`storage`: OP 3) | [Permisos de GTS](gts/permissions.md) |
 | Zian GUI | `/ZianGui` (`/zgui`) | `zian.gui.edit`, `zian.gui.reload` | OP 4, y LuckPerms solo puede quitarlos | [Permisos de GUI](gui/permissions.md) |
 | Zian Manager | `/zianmanager` (`/tiempos`) | `zianmanager.admin` (y `zianmanager.admin.npc-commands`, `zianmanager.admin.quest-commands`) | OP 2 (los dos últimos: OP 4) | [Permisos de Manager](manager/permissions.md) |
-| Zian Mobs | `/zianmobs` | `zianmobs.admin` (y nodos `zianmobs.admin.*`) | OP 2 | [Permisos de Mobs](mobs/permissions.md) |
-| Zian RCT | `/zianrct` | No hay padre. Son nodos sueltos `zianrct.admin.*` (por ejemplo `zianrct.admin.reload`) | OP 2 | [Permisos de RCT](rct/permissions.md) |
-| Zian Utilities | `/ZianUtilities` | `zianutilities.admin` (y nodos `zianutilities.admin.*`) | OP 2 | [Permisos de Utilities](utilities/permissions.md) |
+| Zian Mobs | `/zianmobs` | `zianmobs.admin` (y nodos `zianmobs.admin.*`) | OP 2 (`/zianstorage`: OP 3) | [Permisos de Mobs](mobs/permissions.md) |
+| Zian RCT | `/zianrct` | No hay padre. Son nodos sueltos `zianrct.admin.*` (por ejemplo `zianrct.admin.reload`) | OP 2 (`/zianstorage`: OP 3) | [Permisos de RCT](rct/permissions.md) |
+| Zian Utilities | `/ZianUtilities` | `zianutilities.admin` (y nodos `zianutilities.admin.*`) | OP 2 (`/zianstorage`: OP 3) | [Permisos de Utilities](utilities/permissions.md) |
 
 [Zian Core](core/index.md) no tiene comandos ni permisos.
 
@@ -87,7 +87,6 @@ Tres grupos: `default` (jugadores), `moderador` y `admin`. Los jugadores ya pued
     lp group admin permission set ziangts.admin.reload true
     lp group admin permission set ziangts.admin.editor true
     lp group admin permission set ziangts.admin.storage true
-    lp group admin permission set minecraft.command.zianstorage true
 
     # --- Administradores: nodos padre de los demás mods ---
     lp group admin permission set zianmanager.admin true
@@ -111,13 +110,10 @@ Tres grupos: `default` (jugadores), `moderador` y `admin`. Los jugadores ya pued
     op NombreDelAdmin
     ```
 
-    Con OP de nivel 2 el administrador puede usar casi toda la administración. Para el editor y el recargado de Zian GUI hace falta nivel 4, y para `/zianstorage`, nivel 3.
+    Con OP de nivel 2 el administrador puede usar casi toda la administración. Para el editor y el recargado de Zian GUI hace falta nivel 4, y para `/zianstorage`, nivel 3 (en Manager, nivel 2).
 
 !!! tip "Los administradores también necesitan `ziangts.use`"
     Un administrador al que le pongas `ziangts.use false` pierde también los comandos de administración de GTS. Déjalo sin definir o en `true`.
-
-!!! warning "Pendiente"
-    `minecraft.command.zianstorage` (línea de `admin` de la plantilla) sale del funcionamiento de los comandos raíz en Youer. No se ha probado en un servidor real.
 
 ## Cómo comprobar un permiso
 

@@ -13,6 +13,19 @@ Todo se configura con archivos JSON y, sobre todo, con **editores dentro del jue
 !!! note "Idioma"
     Los textos del juego existen en español de España (`es_es`), español de México (`es_mx`) e inglés (`en_us`).
 
+## Próxima versión 0.2.2
+
+!!! note "En preparación"
+    Esta versión aún no está publicada. Lo siguiente llega con ella.
+
+- Solo cambia `/zianstorage utilities`: tiene un nodo propio, `zianutilities.admin.storage` (ya no usa `zianutilities.breeding.admin`), y sus mensajes de error están traducidos. Mira [Comandos](commands.md#almacenamiento-sqlite) y [Permisos](permissions.md).
+- En Youer, el mod abre la raíz `/zianstorage` y cada rama comprueba su permiso.
+
+## Novedades de la versión 0.2.1
+
+- Arreglos de colocación de textos: la cabecera del editor de gachas ya no pisa el botón Deshacer, «Guardar texto» cabe en su botón, la tarjeta de misiones globales y la ayuda del editor de tragaperras se ven bien.
+- El rango admitido de Cobblemon Raid Dens empieza en la 0.14.10.
+
 ## Requisitos
 
 | Pieza | Versión | ¿Obligatoria? |

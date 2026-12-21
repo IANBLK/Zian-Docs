@@ -25,6 +25,7 @@ The nodes `zianmobs.admin.companions` and `zianmobs.admin.stats` hang from `zian
 | `zianmobs.admin` | OP 2 | Administration panel (`/zianmobs`), `reload`, `mob`, `loot`, `zone`, `review`, `resolve`, companion settings and everything under the next two nodes. |
 | `zianmobs.admin.companions` | OP 2 (or `zianmobs.admin` set to `true`) | `/zianmobs companion grant`, `revoke` and `status`. |
 | `zianmobs.admin.stats` | OP 2 (or `zianmobs.admin` set to `true`) | `/zianmobs stats ...`: season reset, viewing players and ranking holograms. |
+| `zianmobs.admin.storage` | OP 3 | From Mobs 0.4.1: `/zianstorage mobs status` and `retention`. No wildcard grants it: set the exact node. |
 | `zianmobs.top` | Everyone | `/zianmobs top` and the ranking screen. |
 | `zianmobs.loot` | Everyone | `/zianmobs rewards` and `/zianmobs pending`. |
 | `zianmobs.companions.open` | Everyone | `/zianmobs companions`, `/companions`, `/ziancompanions` and `/companeros`. Also renaming and upgrading unlocked companions. |
@@ -51,6 +52,9 @@ On Youer (NeoForge with Bukkit), the root command also goes through Bukkit's per
 
 These nodes never grant administration. If you set them to `false` in LuckPerms for a group, that group will not be able to use the command.
 
+!!! note "`/zianstorage` on Youer"
+    From Mobs 0.4.1, the mod also opens the `/zianstorage` root on Youer and the `mobs` branch checks `zianmobs.admin.storage` (without LuckPerms, OP 3). You no longer need to give `minecraft.command.zianstorage` by hand.
+
 !!! tip "If your server blocks commands by default"
     Some servers deny every `minecraft.command.*`. In that case set these four nodes to `true` for the `default` group, as in the example below.
 
@@ -74,6 +78,7 @@ lp group moderator permission set zianmobs.admin.stats true
 
 # Administrators: everything (the panel, zones, loot and the above)
 lp group admin permission set zianmobs.admin true
+lp group admin permission set zianmobs.admin.storage true
 ```
 
 To take something away from a group, set the node to `false`. For example, so that players cannot see the ranking:

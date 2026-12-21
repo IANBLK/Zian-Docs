@@ -118,8 +118,10 @@ No hace falta escribirlos: al hablar con un entrenador de la Liga, el chat muest
 
 | Comando | Qué hace | Quién puede |
 |---|---|---|
-| `/zianstorage rct status` | Muestra el estado del almacenamiento SQLite de Zian RCT. | OP 3 y además `zianrct.admin.storage` |
-| `/zianstorage rct retention <díasHistorial> <díasInactivo>` | Guarda cuántos días se conservan el historial (de 7 a 3650) y los datos de jugadores inactivos (de 1 a 3650). La limpieza se hace con el servidor parado. | OP 3 y además `zianrct.admin.storage` |
+| `/zianstorage rct status` | Muestra el estado del almacenamiento SQLite de Zian RCT. | `zianrct.admin.storage`. Sin LuckPerms: OP 3 |
+| `/zianstorage rct retention <díasHistorial> <díasInactivo>` | Guarda cuántos días se conservan el historial (de 7 a 3650) y los datos de jugadores inactivos (de 1 a 3650). La limpieza se hace con el servidor parado. | `zianrct.admin.storage`. Sin LuckPerms: OP 3 |
+
+A partir de RCT 0.3.1, basta el nodo `zianrct.admin.storage` (antes hacía falta además OP 3), y la raíz `/zianstorage` solo la ve quien puede usar al menos una rama. Los mensajes de error («Almacenamiento no disponible», «SQLite no está configurado» si usas `retention` sin SQLite, «No se pudo guardar la configuración del almacenamiento») están traducidos al español y al inglés.
 
 !!! warning "Pendiente"
     Falta confirmar cómo se activa el almacenamiento SQLite y qué hace la limpieza; no se describe aquí.

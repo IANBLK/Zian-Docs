@@ -35,10 +35,10 @@ For each action, the mod looks at two nodes: `ziangts.use` and the action's node
 | `ziangts.admin.recovery.resolve` | OP 2 | `/ZianGTS recovery resolve ... confirm` and `/ZianGTS reconcile` (list and close). `ziangts.admin.recovery` does not include it. |
 | `ziangts.admin.reload` | OP 2 | `/ZianGTS admin reload`. |
 | `ziangts.admin.editor` | OP 2 | `/ZianGTS admin editor`, its `deshacer` command and saving changes from the editor screen. |
-| `ziangts.admin.storage` | OP 3 | `/zianstorage gts status` and `/zianstorage gts retention`. |
+| `ziangts.admin.storage` | OP 3 | `/zianstorage gts status` and `/zianstorage gts retention`. No wildcard grants it: set the exact node. |
 
 !!! note "The `admin.*` nodes are independent"
-    Each administration node is checked separately: there is no `ziangts.admin` parent node that includes them. To give them all you must grant them one by one or use the wildcard `ziangts.admin.*`. In this mod the wildcard does grant (unlike Zian GUI). Even so, we recommend exact nodes.
+    Each administration node is checked separately: there is no `ziangts.admin` parent node that includes them. Grant them one by one. Up to GTS 1.1.0 the wildcard `ziangts.admin.*` also granted them; **from GTS 1.1.1 no wildcard grants a `ziangts.admin.*` node**: only the exact node counts.
 
 !!! note "The `ziangts.open` node"
     Zian GTS does **not** check `ziangts.open`. That name is only used by the GTS button in the [Zian GUI](../gui/index.md) menu, where it counts as "public". To stop a player from using the GTS, use `ziangts.use`.
@@ -60,8 +60,8 @@ If either of them already exists (for example, because another plugin defined it
 
 If you set `minecraft.command.ziangts false` for a group in LuckPerms, that group will not be able to run the command.
 
-!!! warning "Pending"
-    `/zianstorage` is a different root command and the mod does not register its `minecraft.command.zianstorage`. Based on how it works as described above, an administrator without OP would also need that node on Youer. It has not been tested on a real server.
+!!! note "`/zianstorage` on Youer"
+    From GTS 1.1.1, the mod also opens the `/zianstorage` root on Youer (`minecraft.command.zianstorage`, for everyone) and the `gts` branch checks `ziangts.admin.storage`. You no longer need to give `minecraft.command.zianstorage` by hand.
 
 ## Example for a typical server
 
@@ -85,7 +85,6 @@ If you set `minecraft.command.ziangts false` for a group in LuckPerms, that grou
     lp group admin permission set ziangts.admin.reload true
     lp group admin permission set ziangts.admin.editor true
     lp group admin permission set ziangts.admin.storage true
-    lp group admin permission set minecraft.command.zianstorage true
     ```
 
 === "OP only"

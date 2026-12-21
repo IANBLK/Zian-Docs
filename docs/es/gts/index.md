@@ -4,6 +4,13 @@ Zian GTS es un mercado de Pokémon (GTS) para servidores con Cobblemon. Los juga
 
 Cada compra pasa por un diario de operaciones: si el servidor se cae a mitad de una operación, el mercado se bloquea y el administrador revisa qué pasó antes de reabrirlo. Los límites del mercado (ofertas por jugador, caducidad, precios) se cambian dentro del juego.
 
+## Próxima versión 1.1.1
+
+!!! note "En preparación"
+    Esta versión aún no está publicada. Lo siguiente llega con ella.
+
+- Solo cambia `/zianstorage gts`: la raíz ya no exige OP 3 por sí misma, la rama `gts` mira `ziangts.admin.storage` (sin LuckPerms, OP 3), un comodín no concede ese nodo y en Youer el mod abre la raíz. Mira [Comandos](commands.md#almacenamiento) y [Permisos](permissions.md).
+
 ## Novedades de la versión 1.1.0
 
 - Las operaciones del mercado se anotan en un **diario** (solo se añade, con sumas de control y puntos de control) sobre SQLite. Si el diario se daña, el mercado pasa a **solo lectura** en vez de seguir.

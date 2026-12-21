@@ -23,6 +23,15 @@ It also includes **step-by-step quests between NPCs**, **nicknames** with a word
 - If you install Lootr, Zian Manager chests are left out of its chest conversion.
 - This guide matches version **0.4.0** (published on CurseForge), tested with NeoForge 21.1.268 (Youer 1050).
 
+## Next version 0.4.1
+
+!!! note "In preparation"
+    This version is not published yet. The following arrives with it.
+
+- `/zianstorage manager` needs `zianmanager.admin` and, without LuckPerms, OP 2 (OP 3 is no longer needed). A LuckPerms wildcard does not grant that node. On Youer, the mod opens the `/zianstorage` root.
+- The loot editor says "1 item per delivery" in the singular.
+- Administrator alerts reach OPs and also anyone with `zianmanager.admin` through LuckPerms.
+
 ## What's new in 0.4.0
 
 - **Streamer mode** with Twitch: several channels, channel-point redemptions, prize weights shown as percentages (edit them with -/+), fixed prizes, giveaway, live announcement with a button to open the stream, and account linking by code.

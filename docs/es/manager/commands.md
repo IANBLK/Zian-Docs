@@ -191,7 +191,7 @@ Piden `zianmanager.admin.streamer` · OP 2. Los premios, premios fijos y canjes 
 
 ## Almacenamiento SQLite (admin)
 
-Este comando es parte de la raíz `/zianstorage`, que comparten varios mods Zian. Pide **OP nivel 3** (LuckPerms no puede saltarse ese nivel) y además `zianmanager.admin`.
+Este comando es parte de la raíz `/zianstorage`, que comparten varios mods Zian. A partir de Manager 0.4.1 pide `zianmanager.admin` y, sin LuckPerms, **OP nivel 2** (ya no hace falta OP 3). Un comodín de LuckPerms no concede ese nodo: pon el nodo exacto. Un `false` sí lo quita.
 
 | Comando | Qué hace |
 |---|---|

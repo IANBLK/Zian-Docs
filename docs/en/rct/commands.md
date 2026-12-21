@@ -118,8 +118,10 @@ You do not need to type them: when you talk to a League trainer, the chat shows 
 
 | Command | What it does | Who can use it |
 |---|---|---|
-| `/zianstorage rct status` | Shows the state of Zian RCT's SQLite storage. | OP 3 and also `zianrct.admin.storage` |
-| `/zianstorage rct retention <historyDays> <inactiveDays>` | Saves how many days history (7 to 3650) and inactive players' data (1 to 3650) are kept. Cleanup runs with the server stopped. | OP 3 and also `zianrct.admin.storage` |
+| `/zianstorage rct status` | Shows the state of Zian RCT's SQLite storage. | `zianrct.admin.storage`. Without LuckPerms: OP 3 |
+| `/zianstorage rct retention <historyDays> <inactiveDays>` | Saves how many days history (7 to 3650) and inactive players' data (1 to 3650) are kept. Cleanup runs with the server stopped. | `zianrct.admin.storage`. Without LuckPerms: OP 3 |
+
+From RCT 0.3.1, the `zianrct.admin.storage` node is enough (OP 3 used to be needed as well), and the `/zianstorage` root is only seen by someone who can use at least one branch. The error messages ("Storage not available", "SQLite is not configured" if you use `retention` without SQLite, "Could not save the storage configuration") are translated into Spanish and English.
 
 !!! warning "Pending"
     Still to confirm: how SQLite storage is turned on and what the cleanup does; not described here.

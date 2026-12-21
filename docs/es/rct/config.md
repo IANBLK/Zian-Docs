@@ -44,7 +44,7 @@ Se crea con los valores por defecto la primera vez. Se escribe de forma segura (
 | `profiles.<perfil>.medals[].color` | texto (opcional) | sin color | Color de la medalla (máximo 16 caracteres). |
 | `profiles.<perfil>.medals[].order` | número | de 0 a 9 | Posición en el Medallero. Único y no negativo. |
 | `profiles.<perfil>.giveMedalItem` | sí/no | `false` | Reservada. Es una clave sin efecto: se valida pero no hace nada, ponga lo que pongas. |
-| `messages.capUnlocked` | texto | `"Has desbloqueado el nivel {cap}."` | Solo admite `{cap}`. Se valida al cargar, pero el mod no muestra este mensaje: cambiarlo no tiene efecto visible. |
+| `messages.capUnlocked` | texto | `"Has desbloqueado el nivel {cap}."` | Solo admite `{cap}`. A partir de RCT 0.3.1 se envía al ganar un combate que sube tu tope de nivel, con `{cap}` = el tope nuevo. |
 | `messages.medalObtained` | texto | `"Has obtenido {medal}."` | Mensaje al ganar una medalla. Solo admite `{medal}`. |
 | `messages.reloadSuccess` | texto | `"Configuración de Zian RCT recargada correctamente."` | Mensaje de recarga correcta. No admite marcadores. |
 | `messages.currentCap` | texto | `"Tu tope de nivel actual es {cap}."` | Respuesta de `/zianrct cap get`. Solo admite `{cap}`. |
@@ -471,6 +471,6 @@ Tras guardar, el editor pide esperar la recarga y después se crea el NPC con el
 |---|---|---|
 | Premios | `config/zianrct/config-backups/` | Antes de cada cambio de premios se guarda una copia. Se conservan las 10 últimas. |
 | Registro de cambios de premios | `config/zianrct/config-changes.jsonl` | Quién cambió qué. |
-| Entrenadores propios y formatos | — | Se guardan de forma segura (archivo temporal y reemplazo), pero **sin copia de seguridad**. Haz copias tú de `zianrct-custom-trainers.json` y `zianrct-trainer-options.json`. |
+| Entrenadores propios y formatos | `config/zianrct/config-backups/` | A partir de RCT 0.3.1, antes de guardar `zianrct-custom-trainers.json` y `zianrct-trainer-options.json` se hace una copia en esa carpeta. Se conservan las 10 últimas. Antes se guardaban de forma segura, pero sin copia: en versiones anteriores, haz copias tú. |
 
 Las acciones del Gestor de NPC y las confirmaciones manuales quedan en el registro del servidor con la etiqueta `[ZIAN-AUDIT]`.
